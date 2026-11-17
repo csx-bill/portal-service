@@ -17,13 +17,15 @@
 CallbackController(/scrm/cp/self/callback/{app})
   → WxCallbackStrategy（Self/Suite 两实现，WxJava 解密验签，先同步返回 "success"）
   → ApplicationEventPublisher 发布 Self/SuiteWxCallbackPayload
-  → @Async @EventListener（Self/SuiteWxCallbackEventListener，EventType.isHandleEvent 过滤）
-  → WxEventDispatcher（EventType → WxEventHandler 枚举表）
+  → @Async @EventListener（Self/SuiteWxCallbackEventListener）
+     · SUITE 模式分流：InfoType 授权生命周期事件（suite_ticket/create_auth/change_auth/cancel_auth/reset_permanent_code，
+       EventType.isSuiteInfoType）→ SuiteLifecycleEventDispatcher（@ConditionalOnSuiteMode 专属）
+     · 业务事件按 EventType.isHandleEvent 白名单过滤 → WxEventDispatcher
   → ChangeExternalContact/Chat/Tag、ChangeContact 等 Handler
-  → 各域 SyncService 刷新本地快照表
+  → 各域 SyncService / IWxSuiteAuthService（corp 域）刷新本地数据
 ```
 
-新增企微事件处理：扩展 `common/enums/EventType`（含 `isHandleEvent` 白名单）→ 新建 `WxEventHandler` 实现 → 在 `WxEventDispatcher` 构造器注册映射。
+新增企微事件处理：扩展 `common/enums/EventType`（含 `isHandleEvent` 白名单）→ 新建 `WxEventHandler` 实现 → 在 `WxEventDispatcher` 构造器注册映射。**服务商授权生命周期事件（SUITE 专属）不得混入 `WxEventDispatcher`**：对应 Handler 与分发逻辑放在 `SuiteLifecycleEventDispatcher`（`@ConditionalOnSuiteMode`，与 Handler 同条件装配，SELF 模式下整体不存在，无需空值防御）。
 
 ### 数据同步模型
 

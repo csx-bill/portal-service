@@ -11,6 +11,11 @@ import java.util.EnumMap;
 import java.util.List;
 import java.util.Map;
 
+/**
+ * 企业业务事件分发器
+ * 仅处理通讯录/客户/群/标签等业务变更事件；
+ * 服务商授权生命周期事件由 {@link SuiteLifecycleEventDispatcher}（SUITE 模式专属）分发
+ */
 @Component
 public class WxEventDispatcher {
 
