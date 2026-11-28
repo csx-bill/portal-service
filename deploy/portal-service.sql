@@ -1255,4 +1255,82 @@ CREATE TABLE `wx_welcome_msg_rule`  (
 -- Records of wx_welcome_msg_rule
 -- ----------------------------
 
+-- ----------------------------
+-- 话术库模块（script）：wx_script_group / wx_script + sys_menu 行
+-- 应用到已有库时单独执行本段即可；种子数据的 @corp_id 需替换为真实企业ID
+-- ----------------------------
+DROP TABLE IF EXISTS `wx_script_group`;
+CREATE TABLE `wx_script_group`  (
+  `id` bigint NOT NULL COMMENT '主键ID',
+  `corp_id` varchar(200) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL COMMENT '企业ID (企微唯一标识)',
+  `group_name` varchar(60) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL COMMENT '分组名称',
+  `sort` bigint NULL DEFAULT NULL COMMENT '排序值，升序（小的在前）',
+  `del_flag` tinyint(1) NULL DEFAULT 0 COMMENT '删除标记,1:已删除,0:正常',
+  `create_by` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '创建人',
+  `update_by` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '修改人',
+  `create_time` datetime NULL DEFAULT NULL COMMENT '创建时间',
+  `update_time` datetime NULL DEFAULT NULL COMMENT '更新时间',
+  `tenant_id` bigint NULL DEFAULT NULL COMMENT '租户id',
+  PRIMARY KEY (`id`) USING BTREE,
+  INDEX `idx_corp_id`(`corp_id` ASC) USING BTREE,
+  INDEX `idx_tenant_id`(`tenant_id` ASC) USING BTREE
+) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_0900_ai_ci COMMENT = '话术分组表' ROW_FORMAT = DYNAMIC;
+
+-- ----------------------------
+-- Table structure for wx_script
+-- ----------------------------
+DROP TABLE IF EXISTS `wx_script`;
+CREATE TABLE `wx_script`  (
+  `id` bigint NOT NULL COMMENT '主键ID',
+  `corp_id` varchar(200) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL COMMENT '企业ID (企微唯一标识)',
+  `group_id` bigint NOT NULL COMMENT '所属分组ID（wx_script_group.id）',
+  `title` varchar(100) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NOT NULL COMMENT '话术标题',
+  `content` json NULL COMMENT '多段混合内容JSON（text/image/video/link，字段与欢迎语/群发同构）',
+  `sort` bigint NULL DEFAULT NULL COMMENT '排序值，升序（小的在前）',
+  `del_flag` tinyint(1) NULL DEFAULT 0 COMMENT '删除标记,1:已删除,0:正常',
+  `create_by` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '创建人',
+  `update_by` varchar(64) CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci NULL DEFAULT NULL COMMENT '修改人',
+  `create_time` datetime NULL DEFAULT NULL COMMENT '创建时间',
+  `update_time` datetime NULL DEFAULT NULL COMMENT '更新时间',
+  `tenant_id` bigint NULL DEFAULT NULL COMMENT '租户id',
+  PRIMARY KEY (`id`) USING BTREE,
+  INDEX `idx_corp_id`(`corp_id` ASC) USING BTREE,
+  INDEX `idx_group_id`(`group_id` ASC) USING BTREE,
+  INDEX `idx_tenant_id`(`tenant_id` ASC) USING BTREE
+) ENGINE = InnoDB CHARACTER SET = utf8mb4 COLLATE = utf8mb4_0900_ai_ci COMMENT = '话术条目表' ROW_FORMAT = DYNAMIC;
+
+-- ----------------------------
+-- Records of wx_script_group（@corp_id 替换为真实企业ID）
+-- ----------------------------
+SET @corp_id := 'ww_replace_with_real_corp_id';
+SET @script_group_open_id := 1920000000000000101;
+SET @script_group_faq_id := 1920000000000000102;
+SET @script_group_case_id := 1920000000000000103;
+INSERT INTO `wx_script_group` VALUES (@script_group_open_id, @corp_id, '开场白', 1, 0, NULL, NULL, NOW(), NULL, 1);
+INSERT INTO `wx_script_group` VALUES (@script_group_faq_id, @corp_id, '常见问答', 2, 0, NULL, NULL, NOW(), NULL, 1);
+INSERT INTO `wx_script_group` VALUES (@script_group_case_id, @corp_id, '产品案例', 3, 0, NULL, NULL, NOW(), NULL, 1);
+
+-- ----------------------------
+-- Records of wx_script（@corp_id 替换为真实企业ID）
+-- ----------------------------
+INSERT INTO `wx_script` VALUES (1920000000000000201, @corp_id, @script_group_open_id, '新客户添加开场白', '[{"msgType":"text","textContent":"您好，我是新企通的顾问小新 👋 很高兴加上您！我们专注企业微信客户运营，有问题随时找我~"}]', 1, 0, NULL, NULL, NOW(), NULL, 1);
+INSERT INTO `wx_script` VALUES (1920000000000000202, @corp_id, @script_group_open_id, '活动邀请开场白', '[{"msgType":"text","textContent":"尊敬的客户您好！本月新企通客户运营沙龙开始报名啦，名额有限，期待您的参与！"},{"msgType":"link","linkTitle":"客户运营沙龙 · 报名入口","linkDesc":"本月主题活动：企微客户运营实战分享","linkUrl":"https://example.com/salon"},{"msgType":"image","url":"https://picsum.photos/seed/script-202/520/416","filename":"活动海报.png"}]', 2, 0, NULL, NULL, NOW(), NULL, 1);
+INSERT INTO `wx_script` VALUES (1920000000000000203, @corp_id, @script_group_faq_id, '产品报价咨询', '[{"msgType":"text","textContent":"我们按坐席数年付收费，基础版 98 元/坐席/月，专业版 198 元/坐席/月，均含全部 SCRM 功能。具体折扣可以联系我给您申请~"}]', 1, 0, NULL, NULL, NOW(), NULL, 1);
+INSERT INTO `wx_script` VALUES (1920000000000000204, @corp_id, @script_group_faq_id, '数据安全说明', '[{"msgType":"text","textContent":"数据安全请放心：全链路 HTTPS 加密传输，敏感词与会话存档均通过企业微信官方接口，数据不出企业私有域。"}]', 2, 0, NULL, NULL, NOW(), NULL, 1);
+INSERT INTO `wx_script` VALUES (1920000000000000205, @corp_id, @script_group_faq_id, '企微接口额度说明', '[{"msgType":"text","textContent":"企微 API 调用有官方频率限制，群发每客户每天最多 1 条。我们平台已内置频控与失败重试，无需额外配置。"}]', 3, 0, NULL, NULL, NOW(), NULL, 1);
+INSERT INTO `wx_script` VALUES (1920000000000000206, @corp_id, @script_group_case_id, '零售行业案例', '[{"msgType":"text","textContent":"某连锁美妆品牌接入后 3 个月：客户总数 +46%，群发送达率 92%，复购率提升 18%。"},{"msgType":"image","url":"https://picsum.photos/seed/script-case/520/416","filename":"案例数据图.png"}]', 1, 0, NULL, NULL, NOW(), NULL, 1);
+INSERT INTO `wx_script` VALUES (1920000000000000207, @corp_id, @script_group_case_id, '教育行业案例', '[{"msgType":"text","textContent":"某职业教育机构用渠道活码 + 自动欢迎语，试听转化率从 12% 提升到 27%，线索流失减少一半。"},{"msgType":"link","linkTitle":"完整案例白皮书","linkDesc":"教育行业企微运营白皮书（2026 版）","linkUrl":"https://example.com/whitepaper"}]', 2, 0, NULL, NULL, NOW(), NULL, 1);
+INSERT INTO `wx_script` VALUES (1920000000000000208, @corp_id, @script_group_case_id, '视频案例演示', '[{"msgType":"text","textContent":"3 分钟看懂新企通如何管理客户："},{"msgType":"video","url":"https://www.w3schools.com/html/mov_bbb.mp4","filename":"产品演示.mp4"}]', 3, 0, NULL, NULL, NOW(), NULL, 1);
+
+-- ----------------------------
+-- Records of sys_menu（Script 菜单 + 按钮，挂 Conversion 目录下；PC 管理页后续开发）
+-- ----------------------------
+INSERT INTO `sys_menu` VALUES (1920000000000000001, 'Script', NULL, '/conversion/script', '/script/index', 1910000000000000012, 9, 1, NULL, '{"icon": "lucide:message-square-text", "title": "话术库"}', 'menu', NULL, 'web-scrm', 0, NULL, NULL, NOW(), NULL);
+INSERT INTO `sys_menu` VALUES (1920000000000000011, '新建话术', 'script:add', NULL, NULL, 1920000000000000001, 1, 1, NULL, NULL, 'button', NULL, 'web-scrm', 0, NULL, NULL, NOW(), NULL);
+INSERT INTO `sys_menu` VALUES (1920000000000000012, '修改话术', 'script:update', NULL, NULL, 1920000000000000001, 2, 1, NULL, NULL, 'button', NULL, 'web-scrm', 0, NULL, NULL, NOW(), NULL);
+INSERT INTO `sys_menu` VALUES (1920000000000000013, '删除话术', 'script:delete', NULL, NULL, 1920000000000000001, 3, 1, NULL, NULL, 'button', NULL, 'web-scrm', 0, NULL, NULL, NOW(), NULL);
+INSERT INTO `sys_menu` VALUES (1920000000000000014, '新建话术分组', 'scriptGroup:add', NULL, NULL, 1920000000000000001, 4, 1, NULL, NULL, 'button', NULL, 'web-scrm', 0, NULL, NULL, NOW(), NULL);
+INSERT INTO `sys_menu` VALUES (1920000000000000015, '修改话术分组', 'scriptGroup:update', NULL, NULL, 1920000000000000001, 5, 1, NULL, NULL, 'button', NULL, 'web-scrm', 0, NULL, NULL, NOW(), NULL);
+INSERT INTO `sys_menu` VALUES (1920000000000000016, '删除话术分组', 'scriptGroup:delete', NULL, NULL, 1920000000000000001, 6, 1, NULL, NULL, 'button', NULL, 'web-scrm', 0, NULL, NULL, NOW(), NULL);
+
 SET FOREIGN_KEY_CHECKS = 1;
