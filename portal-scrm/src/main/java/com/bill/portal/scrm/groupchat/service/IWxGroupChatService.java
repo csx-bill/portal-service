@@ -31,6 +31,14 @@ public interface IWxGroupChatService extends IService<WxGroupChat> {
     List<WxGroupChatMember> listMembers(String chatId);
 
     /**
+     * 客户所在客户群列表（按外部联系人 userid 反查其加入的客户群，建群时间倒序）。
+     * 企微侧边栏画像页使用。
+     * @param corpId 企业ID
+     * @param externalUserId 外部联系人 userid
+     */
+    List<WxGroupChat> listByCustomer(String corpId, String externalUserId);
+
+    /**
      * 群成员变动统计（指定日期的入群/退群数量，date 为空默认当天）
      * @param corpId 企业ID
      * @param chatId 客户群ID（企微 chat_id）

@@ -58,6 +58,13 @@ public class WxGroupChatController {
         return R.success(wxGroupChatService.list(query));
     }
 
+    @GetMapping("/list-by-customer")
+    @Operation(summary = "客户所在客户群", description = "按外部联系人 userid 反查其加入的客户群列表（企微侧边栏画像页使用）")
+    public R<List<WxGroupChat>> listByCustomer(@RequestParam("corpId") String corpId,
+                                               @RequestParam("externalUserId") String externalUserId) {
+        return R.success(wxGroupChatService.listByCustomer(corpId, externalUserId));
+    }
+
     @GetMapping("/member/list")
     @Operation(summary = "群成员列表", description = "按入群时间升序返回指定客户群的成员")
     public R<List<WxGroupChatMember>> memberList(@RequestParam("chatId") String chatId) {

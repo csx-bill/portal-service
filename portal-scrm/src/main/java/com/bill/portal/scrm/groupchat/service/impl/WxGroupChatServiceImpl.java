@@ -57,6 +57,27 @@ public class WxGroupChatServiceImpl extends ServiceImpl<WxGroupChatMapper, WxGro
     }
 
     @Override
+    public List<WxGroupChat> listByCustomer(String corpId, String externalUserId) {
+        // 外部联系人成员（type=2）反查所在群，再取群详情
+        List<WxGroupChatMember> members = wxGroupChatMemberMapper.selectList(
+                Wrappers.<WxGroupChatMember>lambdaQuery()
+                        .eq(WxGroupChatMember::getCorpId, corpId)
+                        .eq(WxGroupChatMember::getUserId, externalUserId)
+                        .eq(WxGroupChatMember::getType, 2));
+        if (members.isEmpty()) {
+            return List.of();
+        }
+        List<String> chatIds = members.stream()
+                .map(WxGroupChatMember::getChatId)
+                .distinct()
+                .toList();
+        return list(Wrappers.<WxGroupChat>lambdaQuery()
+                .eq(WxGroupChat::getCorpId, corpId)
+                .in(WxGroupChat::getChatId, chatIds)
+                .orderByDesc(WxGroupChat::getGroupCreateTime));
+    }
+
+    @Override
     public GroupMemberStatisticDTO memberStatistic(String corpId, String chatId, LocalDate date) {
         LocalDate day = date != null ? date : LocalDate.now();
         LocalDateTime start = day.atStartOfDay();

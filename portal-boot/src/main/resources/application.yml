@@ -66,6 +66,8 @@ tenant:
     - wx_welcome_msg
     - wx_welcome_msg_bind
     - wx_welcome_msg_rule
+    - wx_script_group
+    - wx_script
 
 # knife4j的增强配置
 knife4j:
@@ -86,6 +88,16 @@ security:
     - /oauth2/**
     # 企微回调：腾讯服务器匿名调用
     - /scrm/cp/self/**
+    # 接口文档（knife4j/swagger）
+    - /doc.html
+    - /doc.html/**
+    - /v3/api-docs/**
+    - /swagger-ui/**
+    - /webjars/**
+    # 上传文件的静态访问：img/video 标签无法携带 Authorization 头
+    - /local/**
+    # Spring 错误派发路径，拦截会干扰异常响应
+    - /error
 
 ############## Sa-Token 配置 (文档: https://sa-token.cc) ##############
 sa-token:
