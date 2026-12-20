@@ -1,0 +1,7794 @@
+{
+  "type": "home",
+  "value": {
+    "1772508227561000": {
+      "titleConfig": {
+        "max": 6,
+        "place": "请输入标题",
+        "title": "标题",
+        "value": "标题"
+      },
+      "inputConfig": {
+        "max": 10,
+        "place": "填写内容",
+        "title": "提示文字",
+        "value": "请输入搜索词"
+      },
+      "titleImg": "图片设置",
+      "gradientColor": {
+        "default": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "color": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "title": "组件背景"
+      },
+      "dotColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "title": "选中样式"
+      },
+      "styleConfig": {
+        "tabList": [
+          {
+            "name": "样式一"
+          },
+          {
+            "name": "样式二"
+          }
+        ],
+        "tabVal": 0,
+        "title": "选择风格"
+      },
+      "cname": "轮播搜索",
+      "classConfig": {
+        "tabList": [
+          {
+            "name": "显示"
+          },
+          {
+            "name": "隐藏"
+          }
+        ],
+        "tabVal": 0,
+        "title": "分类设置"
+      },
+      "zIndexConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "组件上浮"
+      },
+      "tabListConfig": {
+        "max": 100,
+        "title": "鼠标拖拽版块可调整选项卡顺序",
+        "list": [
+          {
+            "microPage": {
+              "name": "",
+              "id": 0
+            },
+            "dataType": {
+              "tabList": [
+                {
+                  "name": "微页面"
+                },
+                {
+                  "name": "商品分类"
+                }
+              ],
+              "tabVal": 0,
+              "title": "数据类型"
+            },
+            "text": {
+              "val": "生活家居",
+              "pla": "请输入分类名称",
+              "max": 4,
+              "title": "显示文字"
+            },
+            "classPage": {
+              "name": "",
+              "id": 0
+            }
+          },
+          {
+            "microPage": {
+              "name": "",
+              "id": 0
+            },
+            "dataType": {
+              "tabList": [
+                {
+                  "name": "微页面"
+                },
+                {
+                  "name": "商品分类"
+                }
+              ],
+              "tabVal": 0,
+              "title": "数据类型"
+            },
+            "text": {
+              "val": "运动专区",
+              "pla": "请输入分类名称",
+              "max": 4,
+              "title": "显示文字"
+            },
+            "classPage": {
+              "name": "",
+              "id": 0
+            }
+          },
+          {
+            "microPage": {
+              "name": "",
+              "id": 0
+            },
+            "dataType": {
+              "tabList": [
+                {
+                  "name": "微页面"
+                },
+                {
+                  "name": "商品分类"
+                }
+              ],
+              "tabVal": 0,
+              "title": "数据类型"
+            },
+            "text": {
+              "val": "电子产品",
+              "pla": "请输入分类名称",
+              "max": 4,
+              "title": "显示文字"
+            },
+            "classPage": {
+              "name": "",
+              "id": 0
+            }
+          },
+          {
+            "microPage": {
+              "name": "",
+              "id": 0
+            },
+            "dataType": {
+              "tabList": [
+                {
+                  "name": "微页面"
+                },
+                {
+                  "name": "商品分类"
+                }
+              ],
+              "tabVal": 0,
+              "title": "数据类型"
+            },
+            "text": {
+              "val": "家用电器",
+              "pla": "请输入分类名称",
+              "max": 4,
+              "title": "显示文字"
+            },
+            "classPage": {
+              "name": "",
+              "id": 0
+            }
+          },
+          {
+            "microPage": {
+              "name": "",
+              "id": 0
+            },
+            "dataType": {
+              "tabList": [
+                {
+                  "name": "微页面"
+                },
+                {
+                  "name": "商品分类"
+                }
+              ],
+              "tabVal": 0,
+              "title": "数据类型"
+            },
+            "text": {
+              "val": "家用电器",
+              "pla": "请输入分类名称",
+              "max": 4,
+              "title": "显示文字"
+            },
+            "classPage": {
+              "name": "",
+              "id": 0
+            }
+          }
+        ]
+      },
+      "titleLeft": "展示设置",
+      "docPosition": {
+        "tabList": [
+          {
+            "name": "左对齐"
+          },
+          {
+            "name": "居中对齐"
+          },
+          {
+            "name": "右对齐"
+          }
+        ],
+        "tabVal": 1,
+        "title": "指示器位置"
+      },
+      "docConfig": {
+        "tabList": [
+          {
+            "name": "样式一"
+          },
+          {
+            "name": "样式二"
+          },
+          {
+            "name": "样式三"
+          },
+          {
+            "name": "样式四"
+          }
+        ],
+        "tabVal": 0,
+        "title": "指示器样式"
+      },
+      "borderConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "title": "边框颜色"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "widthConfig": {
+          "val": 1,
+          "min": 1,
+          "title": "边框粗细"
+        },
+        "styleConfig": {
+          "tabList": [
+            {
+              "name": "实线",
+              "style": "solid"
+            },
+            {
+              "name": "虚线",
+              "style": "dashed"
+            },
+            {
+              "name": "点状",
+              "style": "dotted"
+            }
+          ],
+          "tabVal": 0,
+          "title": "边框样式"
+        },
+        "tabVal": 0,
+        "title": "边框设置"
+      },
+      "shadowConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "color": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "title": "阴影颜色"
+        },
+        "spreadConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "扩展半径"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "blurConfig": {
+          "val": 10,
+          "min": 0,
+          "title": "模糊半径"
+        },
+        "tabVal": 0,
+        "xConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "X轴偏移"
+        },
+        "title": "阴影设置",
+        "yConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "Y轴偏移"
+        }
+      },
+      "titleTab": "选项卡设置",
+      "numConfig": {
+        "val": 3,
+        "placeholder": "设置搜索热词显示时间",
+        "title": "滚动时间",
+        "type": "words"
+      },
+      "bottomBgColor": {
+        "default": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "color": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "title": "底部背景"
+      },
+      "titleSearch": "搜索设置",
+      "setUp": {
+        "tabVal": 0
+      },
+      "id": "id1772508227561000",
+      "timestamp": 1772508227561000,
+      "searchConfig": {
+        "tabList": [
+          {
+            "name": "正常显示"
+          },
+          {
+            "name": "滚动至顶部固定"
+          }
+        ],
+        "tabVal": 0,
+        "title": "搜索设置"
+      },
+      "filletImg": {
+        "valName": "圆角值",
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "title": "图片圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "titleGradient": "渐变设置",
+      "hotWords": {
+        "list": [
+          {
+            "val": ""
+          }
+        ]
+      },
+      "titleHotWords": "搜索热词",
+      "titlePointer": "指示器设置",
+      "marginConfig": {
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "isAll": false,
+        "title": "外边距"
+      },
+      "componentBgConfig": {
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#E93323"
+            },
+            {
+              "item": "#E93323"
+            }
+          ],
+          "color": [
+            {
+              "item": "#E93323"
+            },
+            {
+              "item": "#E93323"
+            }
+          ],
+          "title": "背景颜色"
+        },
+        "tabList": [
+          {
+            "name": "颜色"
+          },
+          {
+            "name": "图片"
+          }
+        ],
+        "tabVal": 0,
+        "colorDirection": {
+          "tabList": [
+            {
+              "name": "横向"
+            },
+            {
+              "name": "纵向"
+            },
+            {
+              "name": "左斜"
+            },
+            {
+              "name": "右斜"
+            }
+          ],
+          "tabVal": 0,
+          "title": "渐变方向"
+        },
+        "title": "背景设置",
+        "imageConfig": {
+          "name": "上传图片",
+          "header": "背景图片",
+          "title": "",
+          "type": "code",
+          "url": "",
+          "info": "建议尺寸：750px * 400px"
+        }
+      },
+      "contentConfig": {
+        "val": 20,
+        "min": 0,
+        "title": "内容间距"
+      },
+      "classColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          },
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          },
+          {
+            "item": "#E93323"
+          }
+        ],
+        "title": "下拉分类"
+      },
+      "isHide": false,
+      "searchFix": {
+        "tabList": [
+          {
+            "name": "门店"
+          },
+          {
+            "name": "用户定位"
+          }
+        ],
+        "tabVal": 0,
+        "title": "定位类型"
+      },
+      "dotBgColor": {
+        "default": [
+          {
+            "item": "#DDDDDD"
+          }
+        ],
+        "color": [
+          {
+            "item": "rgba(221, 221, 221, 0.4)"
+          }
+        ],
+        "title": "常规样式"
+      },
+      "paddingConfig": {
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "isAll": false,
+        "title": "内边距"
+      },
+      "titleRight": "标签设置",
+      "logoConfig": {
+        "name": "默认logo",
+        "type": "code",
+        "url": "/local/web-mall/theme/nova-logo.png",
+        "info": "建议：200px * 100px"
+      },
+      "swiperConfig": {
+        "listStyle": 0,
+        "bnt": "添加",
+        "title": "建议：图片尺寸702*320px；鼠标拖拽版块可调整图片顺序",
+        "list": [
+          {
+            "img": "/local/web-mall/theme/nova-banner-1.png",
+            "icon": "",
+            "type": 0,
+            "info": [
+              {
+                "max": 4,
+                "title": "标题",
+                "value": "",
+                "tips": "选填，不超过4个字"
+              },
+              {
+                "max": 100,
+                "title": "链接",
+                "value": "",
+                "tips": "请输入链接"
+              }
+            ]
+          },
+          {
+            "img": "/local/web-mall/theme/nova-banner-2.png",
+            "icon": "",
+            "type": 0,
+            "info": [
+              {
+                "max": 4,
+                "title": "标题",
+                "value": "",
+                "tips": "选填，不超过4个字"
+              },
+              {
+                "max": 100,
+                "title": "链接",
+                "value": "",
+                "tips": "请输入链接"
+              }
+            ]
+          },
+          {
+            "img": "/local/web-mall/theme/nova-banner-3.png",
+            "icon": "",
+            "type": 0,
+            "info": [
+              {
+                "max": 4,
+                "title": "标题",
+                "value": "",
+                "tips": "选填，不超过4个字"
+              },
+              {
+                "max": 100,
+                "title": "链接",
+                "value": "",
+                "tips": "请输入链接"
+              }
+            ]
+          },
+          {
+            "img": "/local/web-mall/theme/nova-banner-4.png",
+            "icon": "",
+            "type": 0,
+            "info": [
+              {
+                "max": 4,
+                "title": "标题",
+                "value": "",
+                "tips": "选填，不超过4个字"
+              },
+              {
+                "max": 100,
+                "title": "链接",
+                "value": "",
+                "tips": "请输入链接"
+              }
+            ]
+          }
+        ],
+        "maxList": 10
+      },
+      "name": "homeComb",
+      "toneConfig": {
+        "tabList": [
+          {
+            "name": "跟随主题风格"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 1,
+        "title": "色调"
+      },
+      "logoUpConfig": {
+        "name": "顶部固定logo",
+        "type": "code",
+        "url": "/local/web-mall/theme/nova-logo-small.png",
+        "info": "建议：200px * 100px"
+      },
+      "desc": "轮播搜索组件",
+      "searchBox": {
+        "tabList": [
+          {
+            "name": "文字"
+          },
+          {
+            "name": "logo"
+          }
+        ],
+        "tabVal": 1,
+        "title": "搜索框"
+      }
+    },
+    "1772508227561001": {
+      "gridItemStyle": {
+        "itemPadding": 8,
+        "itemRadius": 8,
+        "title": "宫格项样式",
+        "itemBgColor": "#ffffff"
+      },
+      "cname": "导航组",
+      "showConfig": {
+        "tabList": [
+          {
+            "name": "固定显示"
+          },
+          {
+            "name": "分页滑动"
+          }
+        ],
+        "tabVal": 0,
+        "title": "展示样式"
+      },
+      "zIndexConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "组件上浮"
+      },
+      "navDisplayStyle": {
+        "tabList": [
+          {
+            "name": "图文展示"
+          },
+          {
+            "name": "纯图片"
+          },
+          {
+            "name": "纯文字"
+          }
+        ],
+        "tabVal": 0,
+        "title": "导航样式"
+      },
+      "headerStyle": {
+        "topPadding": 10,
+        "leftWeight": "normal",
+        "rightWeight": "normal",
+        "fontSize": 14,
+        "rightColor": "#333333",
+        "bottomPadding": 10,
+        "leftRightPadding": 12,
+        "leftColor": "#333333",
+        "title": "头部样式",
+        "rightFontSize": 12
+      },
+      "titleLeft": "展示设置",
+      "number": {
+        "tabList": [
+          {
+            "name": "3个"
+          },
+          {
+            "name": "4个"
+          },
+          {
+            "name": "5个"
+          }
+        ],
+        "tabVal": 2,
+        "title": "单行显示"
+      },
+      "borderConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "title": "边框颜色"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "widthConfig": {
+          "val": 1,
+          "min": 1,
+          "title": "边框粗细"
+        },
+        "styleConfig": {
+          "tabList": [
+            {
+              "name": "实线",
+              "style": "solid"
+            },
+            {
+              "name": "虚线",
+              "style": "dashed"
+            },
+            {
+              "name": "点状",
+              "style": "dotted"
+            }
+          ],
+          "tabVal": 0,
+          "title": "边框样式"
+        },
+        "tabVal": 0,
+        "title": "边框设置"
+      },
+      "leftTopText": {
+        "enable": false,
+        "link": "",
+        "text": "左上角文字",
+        "title": "左上角文字"
+      },
+      "shadowConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "color": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "title": "阴影颜色"
+        },
+        "spreadConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "扩展半径"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "blurConfig": {
+          "val": 10,
+          "min": 0,
+          "title": "模糊半径"
+        },
+        "tabVal": 0,
+        "xConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "X轴偏移"
+        },
+        "title": "阴影设置",
+        "yConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "Y轴偏移"
+        }
+      },
+      "bgColor": {
+        "default": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": " #f5f5f5"
+          },
+          {
+            "item": " #f5f5f5"
+          }
+        ],
+        "title": "组件背景"
+      },
+      "pointerColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "title": "选中样式"
+      },
+      "bottomBgColor": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": " #f5f5f5"
+          }
+        ],
+        "title": "底部背景"
+      },
+      "setUp": {
+        "tabVal": 0
+      },
+      "headerConfig": {
+        "enable": false,
+        "title": "头部设置"
+      },
+      "id": "id1772508227561001",
+      "menuStyleConfig": {
+        "tabList": [
+          {
+            "name": "排列展示"
+          },
+          {
+            "name": "宫格展示"
+          },
+          {
+            "name": "列表展示"
+          }
+        ],
+        "tabVal": 0,
+        "title": "展示样式"
+      },
+      "timestamp": 1772508227561001,
+      "rowsNum": {
+        "tabList": [
+          {
+            "name": "1行"
+          },
+          {
+            "name": "2行"
+          },
+          {
+            "name": "3行"
+          },
+          {
+            "name": "4行"
+          }
+        ],
+        "tabVal": 0,
+        "title": "显示行数"
+      },
+      "filletImg": {
+        "valName": "圆角值",
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "title": "图片圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "gridStyle": {
+        "tabList": [
+          {
+            "name": "3个/行"
+          },
+          {
+            "name": "4个/行"
+          }
+        ],
+        "tabVal": 0,
+        "title": "宫格样式"
+      },
+      "menuConfig": {
+        "listStyle": 0,
+        "bnt": "添加",
+        "title": "最多可添加1张图片，建议宽度90 * 90px",
+        "type": 1,
+        "list": [
+          {
+            "img": "/local/web-mall/theme/nova-menu-seckill.png",
+            "show": true,
+            "icon": "",
+            "type": 0,
+            "info": [
+              {
+                "max": 4,
+                "title": "标题",
+                "value": "限时秒杀",
+                "tips": "选填，不超过4个字"
+              },
+              {
+                "max": 100,
+                "title": "链接",
+                "value": "/pages/activity/goods_seckill/index",
+                "tips": "请输入链接"
+              }
+            ]
+          },
+          {
+            "img": "/local/web-mall/theme/nova-menu-group.png",
+            "show": true,
+            "icon": "",
+            "type": 0,
+            "info": [
+              {
+                "max": 4,
+                "title": "标题",
+                "value": "拼团活动",
+                "tips": "选填，不超过4个字"
+              },
+              {
+                "max": 100,
+                "title": "链接",
+                "value": "/pages/activity/goods_combination/index",
+                "tips": "请输入链接"
+              }
+            ]
+          },
+          {
+            "img": "/local/web-mall/theme/nova-menu-category.png",
+            "show": true,
+            "icon": "",
+            "type": 0,
+            "info": [
+              {
+                "max": 4,
+                "title": "标题",
+                "value": "商品分类",
+                "tips": "选填，不超过4个字"
+              },
+              {
+                "max": 100,
+                "title": "链接",
+                "value": "/pages/goods_cate/goods_cate",
+                "tips": "请输入链接"
+              }
+            ]
+          },
+          {
+            "img": "/local/web-mall/theme/nova-menu-points.png",
+            "show": true,
+            "icon": "",
+            "type": 0,
+            "info": [
+              {
+                "max": 4,
+                "title": "标题",
+                "value": "我的积分",
+                "tips": "选填，不超过4个字"
+              },
+              {
+                "max": 100,
+                "title": "链接",
+                "value": "/pages/users/user_integral/index",
+                "tips": "请输入链接"
+              }
+            ]
+          },
+          {
+            "img": "/local/web-mall/theme/nova-menu-history.png",
+            "show": true,
+            "icon": "",
+            "type": 0,
+            "info": [
+              {
+                "max": 4,
+                "title": "标题",
+                "value": "浏览记录",
+                "tips": "选填，不超过4个字"
+              },
+              {
+                "max": 100,
+                "title": "链接",
+                "value": "/pages/users/user_goods_collection/index",
+                "tips": "请输入链接"
+              }
+            ]
+          },
+          {
+            "img": "/local/web-mall/theme/nova-menu-bargain.png",
+            "show": true,
+            "icon": "",
+            "type": 0,
+            "info": [
+              {
+                "max": 4,
+                "title": "标题",
+                "value": "砍价中心",
+                "tips": "选填，不超过4个字"
+              },
+              {
+                "max": 100,
+                "title": "链接",
+                "value": "/pages/activity/goods_bargain/index",
+                "tips": "请输入链接"
+              }
+            ]
+          },
+          {
+            "img": "/local/web-mall/theme/nova-menu-coupon.png",
+            "show": true,
+            "icon": "",
+            "type": 0,
+            "info": [
+              {
+                "max": 4,
+                "title": "标题",
+                "value": "领优惠券",
+                "tips": "选填，不超过4个字"
+              },
+              {
+                "max": 100,
+                "title": "链接",
+                "value": "/pages/users/user_get_coupon/index",
+                "tips": "请输入链接"
+              }
+            ]
+          },
+          {
+            "img": "/local/web-mall/theme/nova-menu-article.png",
+            "show": true,
+            "icon": "",
+            "type": 0,
+            "info": [
+              {
+                "max": 4,
+                "title": "标题",
+                "value": "文章资讯",
+                "tips": "选填，不超过4个字"
+              },
+              {
+                "max": 100,
+                "title": "链接",
+                "value": "/pages/news/news_list/index",
+                "tips": "请输入链接"
+              }
+            ]
+          },
+          {
+            "img": "/local/web-mall/theme/nova-menu-order.png",
+            "show": true,
+            "icon": "",
+            "type": 0,
+            "info": [
+              {
+                "max": 4,
+                "title": "标题",
+                "value": "订单列表",
+                "tips": "选填，不超过4个字"
+              },
+              {
+                "max": 100,
+                "title": "链接",
+                "value": "/pages/users/order_list/index",
+                "tips": "请输入链接"
+              }
+            ]
+          },
+          {
+            "img": "/local/web-mall/theme/nova-menu-sign.png",
+            "show": true,
+            "icon": "",
+            "type": 0,
+            "info": [
+              {
+                "max": 4,
+                "title": "标题",
+                "value": "我的签到",
+                "tips": "选填，不超过4个字"
+              },
+              {
+                "max": 100,
+                "title": "链接",
+                "value": "/pages/users/user_sgin/index",
+                "tips": "请输入链接"
+              }
+            ]
+          }
+        ],
+        "maxList": 100
+      },
+      "titlePointer": "指示器设置",
+      "marginConfig": {
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 5
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 5
+          },
+          {
+            "val": 10
+          }
+        ],
+        "max": 100,
+        "isAll": true,
+        "title": "外边距"
+      },
+      "pointerBgColor": {
+        "default": [
+          {
+            "item": "#DDDDDD"
+          }
+        ],
+        "color": [
+          {
+            "item": "#DDDDDD"
+          }
+        ],
+        "title": "常规样式"
+      },
+      "componentBgConfig": {
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#fff"
+            },
+            {
+              "item": "#fff"
+            }
+          ],
+          "color": [
+            {
+              "item": "#fff"
+            },
+            {
+              "item": "#fff"
+            }
+          ],
+          "title": "背景颜色"
+        },
+        "tabList": [
+          {
+            "name": "颜色"
+          },
+          {
+            "name": "图片"
+          }
+        ],
+        "tabVal": 0,
+        "colorDirection": {
+          "tabList": [
+            {
+              "name": "横向"
+            },
+            {
+              "name": "纵向"
+            },
+            {
+              "name": "左斜"
+            },
+            {
+              "name": "右斜"
+            }
+          ],
+          "tabVal": 0,
+          "title": "渐变方向"
+        },
+        "title": "背景设置",
+        "imageConfig": {
+          "name": "上传图片",
+          "header": "背景图片",
+          "title": "",
+          "type": "code",
+          "url": "",
+          "info": "建议尺寸：750px * 400px"
+        }
+      },
+      "textColor": {
+        "default": [
+          {
+            "item": "#333"
+          }
+        ],
+        "color": [
+          {
+            "item": "#333"
+          }
+        ],
+        "title": "文字颜色"
+      },
+      "isHide": false,
+      "paddingConfig": {
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 10
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "max": 100,
+        "isAll": true,
+        "title": "内边距"
+      },
+      "customBtnConfig": {
+        "title": "设计组件"
+      },
+      "titleRight": "图片样式",
+      "rightTopText": {
+        "enable": false,
+        "link": "",
+        "text": "右上角文字",
+        "title": "右上角文字"
+      },
+      "titleCurrency": "通用样式",
+      "name": "menus",
+      "titleContent": "内容设置",
+      "toneConfig": {
+        "tabList": [
+          {
+            "name": "跟随主题风格"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 0,
+        "title": "色调"
+      },
+      "fillet": {
+        "valName": "圆角值",
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          }
+        ],
+        "title": "背景圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "iconStyleConfig": {
+        "rotate": {
+          "val": 0,
+          "min": 0,
+          "max": 360,
+          "title": "旋转角度"
+        },
+        "color": {
+          "default": [
+            {
+              "item": "#333"
+            }
+          ],
+          "color": [
+            {
+              "item": "#333"
+            }
+          ],
+          "title": "图标颜色"
+        },
+        "size": {
+          "val": 24,
+          "min": 12,
+          "max": 100,
+          "title": "图标大小"
+        },
+        "position": {
+          "tabList": [
+            {
+              "icon": "iconzuoduiqi"
+            },
+            {
+              "icon": "iconjuzhongduiqi"
+            },
+            {
+              "icon": "iconyouduiqi"
+            }
+          ],
+          "tabVal": 1,
+          "title": "图标位置"
+        }
+      }
+    },
+    "1772508227561002": {
+      "marginConfig": {
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          }
+        ],
+        "isAll": false,
+        "title": "外边距"
+      },
+      "cname": "热区",
+      "zIndexConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "组件上浮"
+      },
+      "prConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "左右边距"
+      },
+      "componentBgConfig": {
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#F5F5F5"
+            },
+            {
+              "item": "#F5F5F5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#F5F5F5"
+            },
+            {
+              "item": "#F5F5F5"
+            }
+          ],
+          "title": "背景颜色"
+        },
+        "tabList": [
+          {
+            "name": "颜色"
+          },
+          {
+            "name": "图片"
+          }
+        ],
+        "tabVal": 0,
+        "colorDirection": {
+          "tabList": [
+            {
+              "name": "横向"
+            },
+            {
+              "name": "纵向"
+            },
+            {
+              "name": "左斜"
+            },
+            {
+              "name": "右斜"
+            }
+          ],
+          "tabVal": 0,
+          "title": "渐变方向"
+        },
+        "title": "背景设置",
+        "imageConfig": {
+          "name": "上传图片",
+          "header": "背景图片",
+          "title": "",
+          "type": "code",
+          "url": "",
+          "info": "建议尺寸：750px * 400px"
+        }
+      },
+      "picStyle": {
+        "list": [],
+        "url": "/local/web-mall/theme/nova-hotspot.png"
+      },
+      "isHide": false,
+      "bottomConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "下边距"
+      },
+      "titleLeft": "内容设置",
+      "mbConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "页面上间距"
+      },
+      "paddingConfig": {
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "isAll": false,
+        "title": "内边距"
+      },
+      "borderConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "title": "边框颜色"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "widthConfig": {
+          "val": 1,
+          "min": 1,
+          "title": "边框粗细"
+        },
+        "styleConfig": {
+          "tabList": [
+            {
+              "name": "实线",
+              "style": "solid"
+            },
+            {
+              "name": "虚线",
+              "style": "dashed"
+            },
+            {
+              "name": "点状",
+              "style": "dotted"
+            }
+          ],
+          "tabVal": 0,
+          "title": "边框样式"
+        },
+        "tabVal": 0,
+        "title": "边框设置"
+      },
+      "shadowConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "color": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "title": "阴影颜色"
+        },
+        "spreadConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "扩展半径"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "blurConfig": {
+          "val": 10,
+          "min": 0,
+          "title": "模糊半径"
+        },
+        "tabVal": 0,
+        "xConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "X轴偏移"
+        },
+        "title": "阴影设置",
+        "yConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "Y轴偏移"
+        }
+      },
+      "titleRight": "通用样式",
+      "topConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "上边距"
+      },
+      "bottomBgColor": {
+        "default": [
+          {
+            "item": "#F5F5F5"
+          }
+        ],
+        "color": [
+          {
+            "item": "#F5F5F5"
+          }
+        ],
+        "name": "bottomBgColor",
+        "title": "底部背景"
+      },
+      "name": "hotspot",
+      "setUp": {
+        "tabVal": 0
+      },
+      "c_common_style": {
+        "color2": "rgba(255,255,255,1)",
+        "color": "rgba(255,255,255,1)",
+        "lr": 0,
+        "type": 0
+      },
+      "fillet": {
+        "valName": "圆角值",
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "title": "背景圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "id": "id1772508227561002",
+      "timestamp": 1772508227561002
+    },
+    "1772508227561004": {
+      "titleConfig": {
+        "tabList": [
+          {
+            "name": "图片"
+          },
+          {
+            "name": "文字"
+          }
+        ],
+        "tabVal": 0,
+        "title": "标题类型"
+      },
+      "styleConfig": {
+        "tabList": [
+          {
+            "name": "背景色"
+          },
+          {
+            "name": "背景图片"
+          }
+        ],
+        "tabVal": 1,
+        "title": "选择风格"
+      },
+      "pinkConfig": {
+        "tabList": [
+          {
+            "name": "显示"
+          },
+          {
+            "name": "隐藏"
+          }
+        ],
+        "tabVal": 0,
+        "title": "拼团按钮"
+      },
+      "borderConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#E93323"
+            }
+          ],
+          "title": "边框颜色"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "widthConfig": {
+          "val": 1,
+          "min": 1,
+          "title": "边框粗细"
+        },
+        "styleConfig": {
+          "tabList": [
+            {
+              "name": "实线",
+              "style": "solid"
+            },
+            {
+              "name": "虚线",
+              "style": "dashed"
+            },
+            {
+              "name": "点状",
+              "style": "dotted"
+            }
+          ],
+          "tabVal": 0,
+          "title": "边框样式"
+        },
+        "tabVal": 1,
+        "title": "边框设置"
+      },
+      "shadowConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "color": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "title": "阴影颜色"
+        },
+        "spreadConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "扩展半径"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "blurConfig": {
+          "val": 10,
+          "min": 0,
+          "title": "模糊半径"
+        },
+        "tabVal": 0,
+        "xConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "X轴偏移"
+        },
+        "title": "阴影设置",
+        "yConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "Y轴偏移"
+        }
+      },
+      "headerBntColor2": {
+        "default": [
+          {
+            "item": "#999"
+          }
+        ],
+        "color": [
+          {
+            "item": "#999"
+          }
+        ],
+        "name": "headerBntColor2",
+        "title": "按钮颜色"
+      },
+      "titleNumber": {
+        "val": 0,
+        "min": 0,
+        "title": "标题字号"
+      },
+      "bntNumber": {
+        "val": 0,
+        "min": 0,
+        "title": "按钮字号"
+      },
+      "titleText": {
+        "tabList": [
+          {
+            "name": "加粗",
+            "style": "bold"
+          },
+          {
+            "name": "正常",
+            "style": "normal"
+          },
+          {
+            "name": "倾斜",
+            "style": "italic"
+          }
+        ],
+        "tabVal": 1,
+        "title": "标题文字"
+      },
+      "setUp": {
+        "tabVal": 1
+      },
+      "id": "id1772508227561004",
+      "goodsName": {
+        "tabList": [
+          {
+            "name": "加粗",
+            "style": "bold"
+          },
+          {
+            "name": "正常",
+            "style": "normal"
+          }
+        ],
+        "tabVal": 1,
+        "title": "商品名称"
+      },
+      "dividerColor": {
+        "default": [
+          {
+            "item": "#DDDDDD"
+          }
+        ],
+        "color": [
+          {
+            "item": "rgba(221, 221, 221, 0)"
+          }
+        ],
+        "name": "dividerColor",
+        "title": "分割线"
+      },
+      "headerBgColor": {
+        "default": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "name": "headerBgColor",
+        "title": "背景颜色"
+      },
+      "filletImg": {
+        "valName": "圆角值",
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "title": "图片圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "titleGoodsList": "商品列表",
+      "bgTitle": "背景图片",
+      "imgBgConfig": {
+        "delType": 0,
+        "name": "背景图片",
+        "type": "code",
+        "title": "背景图片",
+        "url": "/local/web-mall/theme/nova-header-group.png",
+        "info": "建议：710px * 96px"
+      },
+      "titleGoods": "商品设置",
+      "componentBgConfig": {
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#F5F5F5"
+            },
+            {
+              "item": "#F5F5F5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#F5F5F5"
+            },
+            {
+              "item": "#F5F5F5"
+            }
+          ],
+          "title": "背景颜色"
+        },
+        "tabList": [
+          {
+            "name": "颜色"
+          },
+          {
+            "name": "图片"
+          }
+        ],
+        "tabVal": 0,
+        "colorDirection": {
+          "tabList": [
+            {
+              "name": "横向"
+            },
+            {
+              "name": "纵向"
+            },
+            {
+              "name": "左斜"
+            },
+            {
+              "name": "右斜"
+            }
+          ],
+          "tabVal": 0,
+          "title": "渐变方向"
+        },
+        "title": "背景设置",
+        "imageConfig": {
+          "name": "上传图片",
+          "header": "背景图片",
+          "title": "",
+          "type": "code",
+          "url": "",
+          "info": "建议尺寸：750px * 400px"
+        }
+      },
+      "isHide": false,
+      "tipsColor": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "rgba(255, 255, 255, 0)"
+          }
+        ],
+        "name": "tipsColor",
+        "title": "提示文字"
+      },
+      "goodStyleConfig": {
+        "tabList": [
+          {
+            "name": "单列展示"
+          },
+          {
+            "name": "两列纵向"
+          },
+          {
+            "name": "三列展示"
+          },
+          {
+            "name": "左右滑动"
+          }
+        ],
+        "tabVal": 0,
+        "title": "选择风格"
+      },
+      "titleRight": "头部样式",
+      "goodsNameColor": {
+        "default": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "color": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "name": "goodsNameColor",
+        "title": "商品名称"
+      },
+      "goodsBntColor": {
+        "default": [
+          {
+            "item": "#FF7931"
+          },
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#FF7931"
+          },
+          {
+            "item": "#E93323"
+          }
+        ],
+        "name": "goodsBntColor",
+        "title": "按钮颜色"
+      },
+      "name": "pink",
+      "numberConfig": {
+        "val": 3,
+        "min": 1,
+        "title": "商品数量"
+      },
+      "goodsBntTxtColor": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "name": "goodsBntTxtColor",
+        "title": "按钮文字"
+      },
+      "rightBntConfig": {
+        "max": 6,
+        "place": "请输入右侧按钮",
+        "title": "右侧按钮",
+        "value": ""
+      },
+      "cname": "拼团",
+      "zIndexConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "组件上浮"
+      },
+      "titleLeft": "头部设置",
+      "imgConfig": {
+        "delType": 0,
+        "name": "标题图片",
+        "type": "code",
+        "title": "标题图片",
+        "url": "/local/web-mall/theme/nova-title-blank.png",
+        "info": "建议：154px * 32px"
+      },
+      "titleColor": {
+        "default": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "color": [
+          {
+            "item": "rgba(51, 51, 51, 0)"
+          }
+        ],
+        "name": "titleColor",
+        "title": "标题颜色"
+      },
+      "bottomBgColor": {
+        "default": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "color": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "title": "底部背景"
+      },
+      "imgColorConfig": {
+        "delType": 0,
+        "name": "标题图片",
+        "type": "code",
+        "url": "/local/web-mall/theme/nova-title-blank.png",
+        "info": "建议：154px * 32px"
+      },
+      "timestamp": 1772508227561004,
+      "goodsPriceColor": {
+        "default": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "color": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "name": "goodsPriceColor",
+        "title": "划线价"
+      },
+      "titleGoodsStyle": "商品样式",
+      "checkboxInfo": {
+        "name": "checkboxInfo",
+        "title": "展示信息",
+        "type": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "list": [
+          {
+            "name": "商品名称",
+            "id": 0
+          },
+          {
+            "name": "商品标签",
+            "id": 1
+          },
+          {
+            "name": "商品价格",
+            "id": 2
+          },
+          {
+            "name": "划线价",
+            "id": 3
+          }
+        ]
+      },
+      "marginConfig": {
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 5
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 5
+          },
+          {
+            "val": 10
+          }
+        ],
+        "isAll": true,
+        "title": "外边距"
+      },
+      "tipsColor2": {
+        "default": [
+          {
+            "item": "#999"
+          }
+        ],
+        "color": [
+          {
+            "item": "#999"
+          }
+        ],
+        "name": "tipsColor2",
+        "title": "提示文字"
+      },
+      "moduleColor": {
+        "default": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "title": "组件背景"
+      },
+      "labelColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "name": "labelColor",
+        "title": "标签颜色"
+      },
+      "pinkPriceColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "name": "pinkPriceColor",
+        "title": "拼团价格"
+      },
+      "paddingConfig": {
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "isAll": false,
+        "title": "内边距"
+      },
+      "titleTxtConfig": {
+        "max": 6,
+        "place": "请输入标题文字",
+        "title": "标题文字",
+        "value": ""
+      },
+      "titleCurrency": "通用样式",
+      "toneConfig": {
+        "tabList": [
+          {
+            "name": "跟随主题风格"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 0,
+        "title": "色调"
+      },
+      "fillet": {
+        "valName": "圆角值",
+        "val": 11,
+        "min": 0,
+        "valList": [
+          {
+            "val": 11
+          },
+          {
+            "val": 11
+          },
+          {
+            "val": 11
+          },
+          {
+            "val": 11
+          }
+        ],
+        "title": "背景圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "headerBntColor": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "rgba(255, 255, 255, 0)"
+          }
+        ],
+        "name": "headerBntColor",
+        "title": "按钮颜色"
+      }
+    },
+    "1772508227561005": {
+      "titleConfig": {
+        "tabList": [
+          {
+            "name": "图片"
+          },
+          {
+            "name": "文字"
+          }
+        ],
+        "tabVal": 1,
+        "title": "标题类型"
+      },
+      "styleConfig": {
+        "tabList": [
+          {
+            "name": "背景色"
+          },
+          {
+            "name": "背景图片"
+          }
+        ],
+        "tabVal": 1,
+        "title": "选择风格"
+      },
+      "numberColor2": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "name": "numberColor2",
+        "title": "数字"
+      },
+      "seckillPriceColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#FF448F"
+          }
+        ],
+        "name": "seckillPriceColor",
+        "title": "秒杀价格"
+      },
+      "seckillPriceColor2": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "name": "seckillPriceColor2",
+        "title": "秒杀价格"
+      },
+      "borderConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "title": "边框颜色"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "widthConfig": {
+          "val": 1,
+          "min": 1,
+          "title": "边框粗细"
+        },
+        "styleConfig": {
+          "tabList": [
+            {
+              "name": "实线",
+              "style": "solid"
+            },
+            {
+              "name": "虚线",
+              "style": "dashed"
+            },
+            {
+              "name": "点状",
+              "style": "dotted"
+            }
+          ],
+          "tabVal": 0,
+          "title": "边框样式"
+        },
+        "tabVal": 0,
+        "title": "边框设置"
+      },
+      "shadowConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "color": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "title": "阴影颜色"
+        },
+        "spreadConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "扩展半径"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "blurConfig": {
+          "val": 10,
+          "min": 0,
+          "title": "模糊半径"
+        },
+        "tabVal": 0,
+        "xConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "X轴偏移"
+        },
+        "title": "阴影设置",
+        "yConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "Y轴偏移"
+        }
+      },
+      "headerBntColor2": {
+        "default": [
+          {
+            "item": "#999"
+          }
+        ],
+        "color": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "name": "headerBntColor2",
+        "title": "按钮颜色"
+      },
+      "titleNumber": {
+        "val": 16,
+        "min": 0,
+        "title": "标题字号"
+      },
+      "bntNumber": {
+        "val": 12,
+        "min": 0,
+        "title": "按钮字号"
+      },
+      "titleText": {
+        "tabList": [
+          {
+            "name": "加粗",
+            "style": "bold"
+          },
+          {
+            "name": "正常",
+            "style": "normal"
+          },
+          {
+            "name": "倾斜",
+            "style": "italic"
+          }
+        ],
+        "tabVal": 0,
+        "title": "标题文字"
+      },
+      "setUp": {
+        "tabVal": 1
+      },
+      "numberBgColor2": {
+        "default": [
+          {
+            "item": "#E93323"
+          },
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#FF448F"
+          },
+          {
+            "item": "#FF448F"
+          }
+        ],
+        "name": "numberBgColor2",
+        "title": "数字背景"
+      },
+      "id": "id1772508227561005",
+      "goodsName": {
+        "tabList": [
+          {
+            "name": "加粗",
+            "style": "bold"
+          },
+          {
+            "name": "正常",
+            "style": "normal"
+          }
+        ],
+        "tabVal": 1,
+        "title": "商品名称"
+      },
+      "headerBgColor": {
+        "default": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "rgba(255, 255, 255, 0)"
+          },
+          {
+            "item": "rgba(255, 255, 255, 0)"
+          }
+        ],
+        "name": "headerBgColor",
+        "title": "背景颜色"
+      },
+      "filletImg": {
+        "valName": "圆角值",
+        "val": 6,
+        "min": 0,
+        "valList": [
+          {
+            "val": 6
+          },
+          {
+            "val": 6
+          },
+          {
+            "val": 6
+          },
+          {
+            "val": 6
+          }
+        ],
+        "title": "图片圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "titleGoodsList": "商品列表",
+      "imgBgConfig": {
+        "delType": 0,
+        "name": "背景图片",
+        "type": "code",
+        "url": "/local/web-mall/theme/nova-header-seckill.png",
+        "info": "建议：710px * 96px"
+      },
+      "titleGoods": "商品设置",
+      "componentBgConfig": {
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#F5F5F5"
+            },
+            {
+              "item": "#F5F5F5"
+            }
+          ],
+          "color": [
+            {
+              "item": "rgba(245, 245, 245, 0)"
+            },
+            {
+              "item": "rgba(245, 245, 245, 0)"
+            }
+          ],
+          "title": "背景颜色"
+        },
+        "tabList": [
+          {
+            "name": "颜色"
+          },
+          {
+            "name": "图片"
+          }
+        ],
+        "tabVal": 0,
+        "colorDirection": {
+          "tabList": [
+            {
+              "name": "横向"
+            },
+            {
+              "name": "纵向"
+            },
+            {
+              "name": "左斜"
+            },
+            {
+              "name": "右斜"
+            }
+          ],
+          "tabVal": 0,
+          "title": "渐变方向"
+        },
+        "title": "背景设置",
+        "imageConfig": {
+          "name": "上传图片",
+          "header": "背景图片",
+          "title": "",
+          "type": "code",
+          "url": "",
+          "info": "建议尺寸：750px * 400px"
+        }
+      },
+      "isHide": false,
+      "tipsColor": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "rgba(255, 255, 255, 0)"
+          }
+        ],
+        "name": "tipsColor",
+        "title": "距离结束"
+      },
+      "goodStyleConfig": {
+        "tabList": [
+          {
+            "name": "单列展示"
+          },
+          {
+            "name": "两列纵向"
+          },
+          {
+            "name": "三列展示"
+          },
+          {
+            "name": "左右滑动"
+          }
+        ],
+        "tabVal": 3,
+        "title": "选择风格"
+      },
+      "titleRight": "头部样式",
+      "progressColor": {
+        "default": [
+          {
+            "item": "#FF7931"
+          },
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#FF7931"
+          },
+          {
+            "item": "#E93323"
+          }
+        ],
+        "name": "progressColor",
+        "title": "进度条颜色"
+      },
+      "goodsNameColor": {
+        "default": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "color": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "name": "goodsNameColor",
+        "title": "商品名称"
+      },
+      "goodsBntColor": {
+        "default": [
+          {
+            "item": "#FF7931"
+          },
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#FF448F"
+          },
+          {
+            "item": "#FF448F"
+          }
+        ],
+        "name": "goodsBntColor",
+        "title": "按钮颜色"
+      },
+      "name": "seckill",
+      "numberConfig": {
+        "val": 3,
+        "min": 1,
+        "title": "商品数量"
+      },
+      "seckillConfig": {
+        "tabList": [
+          {
+            "name": "显示"
+          },
+          {
+            "name": "隐藏"
+          }
+        ],
+        "tabVal": 0,
+        "title": "秒杀按钮"
+      },
+      "desc": "秒杀介绍",
+      "progressTxtColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "name": "progressTxtColor",
+        "title": "秒杀进度"
+      },
+      "goodsBntTxtColor": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "name": "goodsBntTxtColor",
+        "title": "按钮文字"
+      },
+      "rightBntConfig": {
+        "max": 6,
+        "place": "请输入右侧按钮",
+        "title": "右侧按钮",
+        "value": ""
+      },
+      "cname": "秒杀",
+      "zIndexConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "组件上浮"
+      },
+      "titleLeft": "头部设置",
+      "imgConfig": {
+        "delType": 0,
+        "name": "标题图片",
+        "type": "code",
+        "url": "/local/web-mall/theme/nova-title-blank.png",
+        "info": "建议：154px * 32px"
+      },
+      "titleColor": {
+        "default": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "color": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "name": "titleColor",
+        "title": "标题颜色"
+      },
+      "bottomBgColor": {
+        "default": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "color": [
+          {
+            "item": "rgba(245, 245, 245, 0)"
+          }
+        ],
+        "title": "底部背景"
+      },
+      "numberBgColor": {
+        "default": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "rgba(255, 255, 255, 0)"
+          },
+          {
+            "item": "rgba(255, 255, 255, 0)"
+          }
+        ],
+        "name": "numberBgColor",
+        "title": "数字背景"
+      },
+      "imgColorConfig": {
+        "delType": 0,
+        "name": "标题图片",
+        "type": "code",
+        "url": "/local/web-mall/theme/nova-title-blank.png",
+        "info": "建议：154px * 32px"
+      },
+      "timestamp": 1772508227561005,
+      "goodsPriceColor": {
+        "default": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "color": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "name": "goodsPriceColor",
+        "title": "划线价"
+      },
+      "titleGoodsStyle": "商品样式",
+      "checkboxInfo": {
+        "name": "checkboxInfo",
+        "title": "展示信息",
+        "type": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "list": [
+          {
+            "name": "商品名称",
+            "id": 0
+          },
+          {
+            "name": "秒杀进度",
+            "id": 1
+          },
+          {
+            "name": "商品价格",
+            "id": 2
+          },
+          {
+            "name": "划线价",
+            "id": 3
+          }
+        ]
+      },
+      "marginConfig": {
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 5
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 5
+          },
+          {
+            "val": 10
+          }
+        ],
+        "isAll": true,
+        "title": "外边距"
+      },
+      "tipsColor2": {
+        "default": [
+          {
+            "item": "#666"
+          }
+        ],
+        "color": [
+          {
+            "item": "#666"
+          }
+        ],
+        "name": "tipsColor2",
+        "title": "距离结束"
+      },
+      "moduleColor": {
+        "default": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "title": "组件背景"
+      },
+      "paddingConfig": {
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "isAll": false,
+        "title": "内边距"
+      },
+      "titleTxtConfig": {
+        "max": 6,
+        "place": "请输入标题文字",
+        "title": "标题文字",
+        "value": ""
+      },
+      "numberColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "rgba(233, 51, 35, 0)"
+          }
+        ],
+        "name": "numberColor",
+        "title": "数字"
+      },
+      "titleCurrency": "通用样式",
+      "toneConfig": {
+        "tabList": [
+          {
+            "name": "跟随主题风格"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 0,
+        "title": "色调"
+      },
+      "fillet": {
+        "valName": "圆角值",
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          }
+        ],
+        "title": "背景圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "headerBntColor": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "rgba(255, 255, 255, 0)"
+          }
+        ],
+        "name": "headerBntColor",
+        "title": "按钮颜色"
+      }
+    },
+    "1772508227561006": {
+      "titleConfig": {
+        "tabList": [
+          {
+            "name": "图片"
+          },
+          {
+            "name": "文字"
+          }
+        ],
+        "tabVal": 0,
+        "title": "标题类型"
+      },
+      "styleConfig": {
+        "tabList": [
+          {
+            "name": "背景色"
+          },
+          {
+            "name": "背景图片"
+          }
+        ],
+        "tabVal": 0,
+        "title": "选择风格"
+      },
+      "tipTxtConfig": {
+        "max": 10,
+        "place": "请输入提示文字",
+        "title": "提示文字",
+        "value": "低至0元免费拿"
+      },
+      "borderConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "title": "边框颜色"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "widthConfig": {
+          "val": 1,
+          "min": 1,
+          "title": "边框粗细"
+        },
+        "styleConfig": {
+          "tabList": [
+            {
+              "name": "实线",
+              "style": "solid"
+            },
+            {
+              "name": "虚线",
+              "style": "dashed"
+            },
+            {
+              "name": "点状",
+              "style": "dotted"
+            }
+          ],
+          "tabVal": 0,
+          "title": "边框样式"
+        },
+        "tabVal": 0,
+        "title": "边框设置"
+      },
+      "shadowConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "color": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "title": "阴影颜色"
+        },
+        "spreadConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "扩展半径"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "blurConfig": {
+          "val": 10,
+          "min": 0,
+          "title": "模糊半径"
+        },
+        "tabVal": 0,
+        "xConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "X轴偏移"
+        },
+        "title": "阴影设置",
+        "yConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "Y轴偏移"
+        }
+      },
+      "headerBntColor2": {
+        "default": [
+          {
+            "item": "#999"
+          }
+        ],
+        "color": [
+          {
+            "item": "#999"
+          }
+        ],
+        "name": "headerBntColor2",
+        "title": "按钮颜色"
+      },
+      "titleNumber": {
+        "val": 16,
+        "min": 0,
+        "title": "标题字号"
+      },
+      "bntNumber": {
+        "val": 12,
+        "min": 0,
+        "title": "按钮字号"
+      },
+      "titleText": {
+        "tabList": [
+          {
+            "name": "加粗",
+            "style": "bold"
+          },
+          {
+            "name": "正常",
+            "style": "normal"
+          },
+          {
+            "name": "倾斜",
+            "style": "italic"
+          }
+        ],
+        "tabVal": 0,
+        "title": "标题文字"
+      },
+      "setUp": {
+        "tabVal": 1
+      },
+      "id": "id1772508227561006",
+      "goodsName": {
+        "tabList": [
+          {
+            "name": "加粗",
+            "style": "bold"
+          },
+          {
+            "name": "正常",
+            "style": "normal"
+          }
+        ],
+        "tabVal": 1,
+        "title": "商品名称"
+      },
+      "dividerColor": {
+        "default": [
+          {
+            "item": "#DDDDDD"
+          }
+        ],
+        "color": [
+          {
+            "item": "#DDDDDD"
+          }
+        ],
+        "name": "dividerColor",
+        "title": "分割线"
+      },
+      "headerBgColor": {
+        "default": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "name": "headerBgColor",
+        "title": "背景颜色"
+      },
+      "filletImg": {
+        "valName": "圆角值",
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "title": "图片圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "titleGoodsList": "商品列表",
+      "imgBgConfig": {
+        "delType": 0,
+        "name": "背景图片",
+        "type": "code",
+        "url": "/local/web-mall/theme/nova-header-bargain.png",
+        "info": "建议：710px * 96px"
+      },
+      "titleGoods": "商品设置",
+      "componentBgConfig": {
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#F5F5F5"
+            },
+            {
+              "item": "#F5F5F5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#F5F5F5"
+            },
+            {
+              "item": "#F5F5F5"
+            }
+          ],
+          "title": "背景颜色"
+        },
+        "tabList": [
+          {
+            "name": "颜色"
+          },
+          {
+            "name": "图片"
+          }
+        ],
+        "tabVal": 0,
+        "colorDirection": {
+          "tabList": [
+            {
+              "name": "横向"
+            },
+            {
+              "name": "纵向"
+            },
+            {
+              "name": "左斜"
+            },
+            {
+              "name": "右斜"
+            }
+          ],
+          "tabVal": 0,
+          "title": "渐变方向"
+        },
+        "title": "背景设置",
+        "imageConfig": {
+          "name": "上传图片",
+          "header": "背景图片",
+          "title": "",
+          "type": "code",
+          "url": "",
+          "info": "建议尺寸：750px * 400px"
+        }
+      },
+      "isHide": false,
+      "tipsColor": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "name": "tipsColor",
+        "title": "提示文字"
+      },
+      "goodStyleConfig": {
+        "tabList": [
+          {
+            "name": "单列展示"
+          },
+          {
+            "name": "两列展示"
+          },
+          {
+            "name": "三列展示"
+          },
+          {
+            "name": "左右滑动"
+          }
+        ],
+        "tabVal": 1,
+        "title": "选择风格"
+      },
+      "titleRight": "头部样式",
+      "goodsNameColor": {
+        "default": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "color": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "name": "goodsNameColor",
+        "title": "商品名称"
+      },
+      "goodsBntColor": {
+        "default": [
+          {
+            "item": "#FF7931"
+          },
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#FF7931"
+          },
+          {
+            "item": "#E93323"
+          }
+        ],
+        "name": "goodsBntColor",
+        "title": "按钮颜色"
+      },
+      "name": "bargain",
+      "numberConfig": {
+        "val": 2,
+        "min": 1,
+        "title": "商品数量"
+      },
+      "desc": "砍价的介绍",
+      "joinNumColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "name": "joinNumColor",
+        "title": "参与人数"
+      },
+      "goodsBntTxtColor": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "name": "goodsBntTxtColor",
+        "title": "按钮文字"
+      },
+      "bargainConfig": {
+        "tabList": [
+          {
+            "name": "显示"
+          },
+          {
+            "name": "隐藏"
+          }
+        ],
+        "tabVal": 0,
+        "title": "砍价按钮"
+      },
+      "rightBntConfig": {
+        "max": 4,
+        "place": "请输入右侧按钮",
+        "title": "右侧按钮",
+        "value": "更多"
+      },
+      "cname": "砍价",
+      "zIndexConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "组件上浮"
+      },
+      "joinBgColor": {
+        "default": [
+          {
+            "item": "#FF7931"
+          },
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#FF7931"
+          },
+          {
+            "item": "#E93323"
+          }
+        ],
+        "name": "progressColor",
+        "title": "参与背景"
+      },
+      "titleLeft": "头部设置",
+      "imgConfig": {
+        "delType": 0,
+        "name": "标题图片",
+        "type": "code",
+        "url": "/local/web-mall/theme/nova-title-bargain.png",
+        "info": "建议：154px * 32px"
+      },
+      "titleColor": {
+        "default": [
+          {
+            "item": "#282828"
+          }
+        ],
+        "color": [
+          {
+            "item": "#282828"
+          }
+        ],
+        "name": "titleColor",
+        "title": "标题颜色"
+      },
+      "bottomBgColor": {
+        "default": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "color": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "title": "底部背景"
+      },
+      "c_common_style": {
+        "color2": {
+          "val": "",
+          "name": "lineColor",
+          "title": "线条颜色"
+        },
+        "color": {
+          "val": "",
+          "name": "bgColor",
+          "title": "背景颜色"
+        },
+        "lr": {
+          "val": 0,
+          "min": 0,
+          "max": 100,
+          "title": "左右边距"
+        },
+        "type": 0
+      },
+      "joinNumColor2": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "name": "joinNumColor2",
+        "title": "参与人数"
+      },
+      "imgColorConfig": {
+        "delType": 0,
+        "name": "标题图片",
+        "type": "code",
+        "url": "/local/web-mall/theme/nova-title-bargain.png",
+        "info": "建议：154px * 32px"
+      },
+      "timestamp": 1772508227561006,
+      "bargainPriceColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "name": "bargainPriceColor",
+        "title": "砍价价格"
+      },
+      "goodsPriceColor": {
+        "default": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "color": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "name": "goodsPriceColor",
+        "title": "划线价"
+      },
+      "titleGoodsStyle": "商品样式",
+      "checkboxInfo": {
+        "name": "checkboxInfo",
+        "title": "展示信息",
+        "type": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "list": [
+          {
+            "name": "商品名称",
+            "id": 0
+          },
+          {
+            "name": "参与人数",
+            "id": 1
+          },
+          {
+            "name": "商品价格",
+            "id": 2
+          },
+          {
+            "name": "划线价",
+            "id": 3
+          }
+        ]
+      },
+      "marginConfig": {
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 5
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 5
+          },
+          {
+            "val": 10
+          }
+        ],
+        "isAll": true,
+        "title": "外边距"
+      },
+      "tipsColor2": {
+        "default": [
+          {
+            "item": "#999"
+          }
+        ],
+        "color": [
+          {
+            "item": "#999"
+          }
+        ],
+        "name": "tipsColor2",
+        "title": "提示文字"
+      },
+      "moduleColor": {
+        "default": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "title": "组件背景"
+      },
+      "paddingConfig": {
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 10
+          }
+        ],
+        "isAll": false,
+        "title": "内边距"
+      },
+      "titleTxtConfig": {
+        "max": 6,
+        "place": "请输入标题文字",
+        "title": "标题文字",
+        "value": "疯狂砍价"
+      },
+      "titleCurrency": "通用样式",
+      "toneConfig": {
+        "tabList": [
+          {
+            "name": "跟随主题风格"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 0,
+        "title": "色调"
+      },
+      "fillet": {
+        "valName": "圆角值",
+        "val": 8,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "title": "背景圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "headerBntColor": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "name": "headerBntColor",
+        "title": "按钮颜色"
+      }
+    },
+    "1772508227561007": {
+      "bntBgColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          },
+          {
+            "item": "#FF7931"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          },
+          {
+            "item": "#FF7931"
+          }
+        ],
+        "name": "bntBgColor",
+        "title": "按钮颜色"
+      },
+      "styleConfig": {
+        "tabList": [
+          {
+            "name": "样式一"
+          },
+          {
+            "name": "样式二"
+          },
+          {
+            "name": "样式三"
+          },
+          {
+            "name": "样式四"
+          },
+          {
+            "name": "样式五"
+          }
+        ],
+        "tabVal": 0,
+        "title": "选择风格"
+      },
+      "cname": "商品选项卡",
+      "decorateColor2": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "title": "装饰元素"
+      },
+      "zIndexConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "组件上浮"
+      },
+      "titleLeft": "展示设置",
+      "cartConfig": {
+        "tabList": [
+          {
+            "name": "显示"
+          },
+          {
+            "name": "隐藏"
+          }
+        ],
+        "tabVal": 0,
+        "title": "是否显示"
+      },
+      "borderConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "title": "边框颜色"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "widthConfig": {
+          "val": 1,
+          "min": 1,
+          "title": "边框粗细"
+        },
+        "styleConfig": {
+          "tabList": [
+            {
+              "name": "实线",
+              "style": "solid"
+            },
+            {
+              "name": "虚线",
+              "style": "dashed"
+            },
+            {
+              "name": "点状",
+              "style": "dotted"
+            }
+          ],
+          "tabVal": 0,
+          "title": "边框样式"
+        },
+        "tabVal": 0,
+        "title": "边框设置"
+      },
+      "shadowConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "color": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "title": "阴影颜色"
+        },
+        "spreadConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "扩展半径"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "blurConfig": {
+          "val": 10,
+          "min": 0,
+          "title": "模糊半径"
+        },
+        "tabVal": 0,
+        "xConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "X轴偏移"
+        },
+        "title": "阴影设置",
+        "yConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "Y轴偏移"
+        }
+      },
+      "titleTab": "选项卡设置",
+      "bottomBgColor": {
+        "default": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "color": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "title": "底部背景"
+      },
+      "toneCartConfig": {
+        "tabList": [
+          {
+            "name": "跟随主题风格"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 0,
+        "title": "色调"
+      },
+      "setUp": {
+        "tabVal": 1
+      },
+      "id": "id1772508227561007",
+      "timestamp": 1772508227561007,
+      "bntConfig": {
+        "tabList": [
+          {
+            "name": "进入商品详情页"
+          },
+          {
+            "name": "商品加购"
+          }
+        ],
+        "tabVal": 1,
+        "title": "按钮效果"
+      },
+      "goodsPriceColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "name": "goodsPriceColor",
+        "title": "商品价格"
+      },
+      "marginConfig": {
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 5
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 5
+          },
+          {
+            "val": 10
+          }
+        ],
+        "isAll": true,
+        "title": "外边距"
+      },
+      "slideConfig": {
+        "tabList": [
+          {
+            "name": "启用"
+          },
+          {
+            "name": "不启用"
+          }
+        ],
+        "tabVal": 1,
+        "title": "滑动置顶"
+      },
+      "tabConfig": {
+        "max": "",
+        "title": "点击下方选项卡可进行编辑；鼠标拖拽版块可调整顺序",
+        "list": [
+          {
+            "selectConfig": {
+              "activeValue": []
+            },
+            "image": "",
+            "numConfig": {
+              "val": 6
+            },
+            "chiild": [
+              {
+                "val": "首发新品",
+                "pla": "选填，不超过四个字",
+                "max": 4,
+                "title": "标题"
+              },
+              {
+                "val": "最新出炉",
+                "pla": "选填，不超过四个字",
+                "max": 4,
+                "title": "简介"
+              }
+            ],
+            "goodsList": {
+              "max": 20,
+              "list": [
+                {
+                  "presale_end_time": 0,
+                  "limit_type": 0,
+                  "is_sub": 0,
+                  "temp_id": 0,
+                  "product_price": "269.00",
+                  "sales": 0,
+                  "price": 30,
+                  "is_hot": 0,
+                  "cate_name": "手机数码",
+                  "id": "9103",
+                  "keyword": "",
+                  "stock": 5,
+                  "ot_price": 36,
+                  "image": "/local/web-mall/product/nova-product-watch.png",
+                  "store_info": "",
+                  "label_list": "",
+                  "is_benefit": 0,
+                  "is_good": 0,
+                  "is_new": 0,
+                  "virtual_type": 0,
+                  "is_vip": 0,
+                  "min_qty": 1,
+                  "cate_id": "100",
+                  "sort": 0,
+                  "soure_link": "",
+                  "attrs": [
+                    {
+                      "brokerage": 0,
+                      "cost": 219,
+                      "value2": "46mm",
+                      "value1": "黑色",
+                      "suk": "黑色,46mm",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-watch.png",
+                      "product_price": 269,
+                      "volume": 1,
+                      "brokerage_two": 0,
+                      "price": 269,
+                      "quota": 0,
+                      "unique": "11c60075",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "黑色",
+                        "直径": "46mm"
+                      },
+                      "vip_price": 0,
+                      "stock": 100,
+                      "ot_price": 359,
+                      "bar_code_number": ""
+                    }
+                  ],
+                  "unit_name": "件",
+                  "video_link": "",
+                  "is_gift": 0,
+                  "vip_product_type": 0,
+                  "spu": "5254981082521",
+                  "vip_price": 0,
+                  "ficti": 30,
+                  "browse": 0,
+                  "is_virtual": 0,
+                  "give_integral": 100,
+                  "is_seckill": 0,
+                  "protection_list": "",
+                  "activity": "0,1,2,3",
+                  "freight": 2,
+                  "is_product_type": 1,
+                  "spec_type": 1,
+                  "logistics": [
+                    "1",
+                    "2"
+                  ],
+                  "recommend_image": "",
+                  "is_best": 1,
+                  "is_postage": 0,
+                  "recommend_list": "1,2",
+                  "custom_form": "[]",
+                  "is_del": 0,
+                  "store_name": "部分包邮商品",
+                  "vip_product": 0,
+                  "gift_price": "0.00",
+                  "is_limit": 0,
+                  "cost": 219,
+                  "mer_id": 0,
+                  "command_word": "",
+                  "code_path": "",
+                  "default_sku": "",
+                  "params_list": "",
+                  "slider_image": [
+                    "/local/web-mall/product/nova-product-watch.png"
+                  ],
+                  "presale_start_time": 0,
+                  "presale_day": 1,
+                  "presale": 0,
+                  "is_show": 1,
+                  "postage": 0,
+                  "is_bargain": 0,
+                  "mer_use": 0,
+                  "bar_code": "",
+                  "add_time": 1676281988,
+                  "label_id": "",
+                  "limit_num": 0,
+                  "product_id": "9103"
+                },
+                {
+                  "presale_end_time": 1703952000,
+                  "limit_type": 1,
+                  "is_sub": 1,
+                  "temp_id": 0,
+                  "product_price": "1999.00",
+                  "sales": 0,
+                  "price": 50,
+                  "is_hot": 0,
+                  "cate_name": "服饰鞋包",
+                  "id": "9102",
+                  "keyword": "",
+                  "stock": 5,
+                  "ot_price": 60,
+                  "image": "/local/web-mall/product/nova-product-headphones.png",
+                  "store_info": "",
+                  "label_list": "",
+                  "is_benefit": 0,
+                  "is_good": 0,
+                  "is_new": 0,
+                  "virtual_type": 0,
+                  "is_vip": 1,
+                  "min_qty": 1,
+                  "cate_id": "201",
+                  "sort": 0,
+                  "soure_link": "",
+                  "attrs": [
+                    {
+                      "brokerage": 10,
+                      "cost": 1699,
+                      "value1": "银色",
+                      "suk": "银色",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-sneaker.png",
+                      "product_price": 1999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 1999,
+                      "quota": 0,
+                      "unique": "318d6620",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "银色"
+                      },
+                      "vip_price": 1988,
+                      "stock": 100,
+                      "ot_price": 2199,
+                      "bar_code_number": ""
+                    }
+                  ],
+                  "unit_name": "套",
+                  "video_link": "",
+                  "is_gift": 0,
+                  "vip_product_type": 0,
+                  "spu": "5152534940292",
+                  "vip_price": 1988,
+                  "ficti": 11,
+                  "browse": 0,
+                  "is_virtual": 0,
+                  "give_integral": 1500,
+                  "is_seckill": 0,
+                  "protection_list": "",
+                  "activity": "0,1,2,3",
+                  "freight": 2,
+                  "is_product_type": 1,
+                  "spec_type": 1,
+                  "logistics": [
+                    "1",
+                    "2"
+                  ],
+                  "recommend_image": "",
+                  "is_best": 1,
+                  "is_postage": 0,
+                  "recommend_list": "1",
+                  "custom_form": "[]",
+                  "is_del": 0,
+                  "store_name": "全国包邮商品",
+                  "vip_product": 0,
+                  "gift_price": "0.00",
+                  "is_limit": 1,
+                  "cost": 1699,
+                  "mer_id": 0,
+                  "command_word": "",
+                  "code_path": "",
+                  "default_sku": "",
+                  "params_list": "",
+                  "slider_image": [
+                    "/local/web-mall/product/nova-product-headphones.png"
+                  ],
+                  "presale_start_time": 1676131200,
+                  "presale_day": 10,
+                  "presale": 1,
+                  "is_show": 1,
+                  "postage": 1,
+                  "is_bargain": 0,
+                  "mer_use": 0,
+                  "bar_code": "",
+                  "add_time": 1676281443,
+                  "label_id": "",
+                  "limit_num": 1,
+                  "product_id": "9102"
+                },
+                {
+                  "presale_end_time": 0,
+                  "limit_type": 2,
+                  "is_sub": 0,
+                  "temp_id": 0,
+                  "product_price": "2299.00",
+                  "sales": 0,
+                  "price": 100,
+                  "is_hot": 0,
+                  "cate_name": "手机通讯",
+                  "id": "9101",
+                  "keyword": "",
+                  "stock": 8,
+                  "ot_price": 120,
+                  "image": "/local/web-mall/product/nova-product-sneaker.png",
+                  "store_info": "",
+                  "label_list": "",
+                  "is_benefit": 0,
+                  "is_good": 0,
+                  "is_new": 0,
+                  "virtual_type": 0,
+                  "is_vip": 1,
+                  "min_qty": 1,
+                  "cate_id": "101",
+                  "sort": 0,
+                  "soure_link": "",
+                  "attrs": [
+                    {
+                      "brokerage": 0,
+                      "cost": 2099,
+                      "value2": "8+128",
+                      "value1": "冰冰蓝",
+                      "suk": "冰冰蓝,8+128",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-bag.png",
+                      "product_price": 2299,
+                      "volume": 1,
+                      "brokerage_two": 0,
+                      "price": 2299,
+                      "quota": 0,
+                      "unique": "a1a5e606",
+                      "bar_code": "123123",
+                      "detail": {
+                        "颜色": "冰冰蓝",
+                        "机型": "8+128"
+                      },
+                      "vip_price": 2288,
+                      "stock": 100,
+                      "ot_price": 2899,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 0,
+                      "cost": 2099,
+                      "value2": "8+256",
+                      "value1": "冰冰蓝",
+                      "suk": "冰冰蓝,8+256",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-bag.png",
+                      "product_price": 2299,
+                      "volume": 1,
+                      "brokerage_two": 0,
+                      "price": 2299,
+                      "quota": 0,
+                      "unique": "3023a2cc",
+                      "bar_code": "123123",
+                      "detail": {
+                        "颜色": "冰冰蓝",
+                        "机型": "8+256"
+                      },
+                      "vip_price": 2288,
+                      "stock": 100,
+                      "ot_price": 2899,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 0,
+                      "cost": 2099,
+                      "value2": "8+128",
+                      "value1": "小白裙",
+                      "suk": "小白裙,8+128",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-bag.png",
+                      "product_price": 2299,
+                      "volume": 1,
+                      "brokerage_two": 0,
+                      "price": 2299,
+                      "quota": 0,
+                      "unique": "a918ea81",
+                      "bar_code": "123123",
+                      "detail": {
+                        "颜色": "小白裙",
+                        "机型": "8+128"
+                      },
+                      "vip_price": 2288,
+                      "stock": 100,
+                      "ot_price": 2899,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 0,
+                      "cost": 2099,
+                      "value2": "8+256",
+                      "value1": "小白裙",
+                      "suk": "小白裙,8+256",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-bag.png",
+                      "product_price": 2299,
+                      "volume": 1,
+                      "brokerage_two": 0,
+                      "price": 2299,
+                      "quota": 0,
+                      "unique": "fdc24d0f",
+                      "bar_code": "123123",
+                      "detail": {
+                        "颜色": "小白裙",
+                        "机型": "8+256"
+                      },
+                      "vip_price": 2288,
+                      "stock": 100,
+                      "ot_price": 2899,
+                      "bar_code_number": ""
+                    }
+                  ],
+                  "unit_name": "个",
+                  "video_link": "",
+                  "is_gift": 0,
+                  "vip_product_type": 0,
+                  "spu": "5399565077794",
+                  "vip_price": 2288,
+                  "ficti": 18,
+                  "browse": 0,
+                  "is_virtual": 0,
+                  "give_integral": 2100,
+                  "is_seckill": 0,
+                  "protection_list": "",
+                  "activity": "0,1,2,3",
+                  "freight": 2,
+                  "is_product_type": 1,
+                  "spec_type": 1,
+                  "logistics": [
+                    "1",
+                    "2"
+                  ],
+                  "recommend_image": "",
+                  "is_best": 1,
+                  "is_postage": 0,
+                  "recommend_list": "",
+                  "custom_form": "[]",
+                  "is_del": 0,
+                  "store_name": "按件运费商品",
+                  "vip_product": 0,
+                  "gift_price": "0.00",
+                  "is_limit": 1,
+                  "cost": 2099,
+                  "mer_id": 0,
+                  "command_word": "",
+                  "code_path": "",
+                  "default_sku": "",
+                  "params_list": "",
+                  "slider_image": [
+                    "/local/web-mall/product/nova-product-sneaker.png"
+                  ],
+                  "presale_start_time": 0,
+                  "presale_day": 1,
+                  "presale": 0,
+                  "is_show": 1,
+                  "postage": 0,
+                  "is_bargain": 0,
+                  "mer_use": 0,
+                  "bar_code": "",
+                  "add_time": 1676280949,
+                  "label_id": "",
+                  "limit_num": 2,
+                  "product_id": "9101"
+                },
+                {
+                  "presale_end_time": 0,
+                  "limit_type": 2,
+                  "is_sub": 1,
+                  "temp_id": 0,
+                  "product_price": "3999.00",
+                  "sales": 0,
+                  "price": 30,
+                  "is_hot": 0,
+                  "cate_name": "手机数码",
+                  "id": "9103",
+                  "keyword": "",
+                  "stock": 5,
+                  "ot_price": 36,
+                  "image": "/local/web-mall/product/nova-product-watch.png",
+                  "store_info": "",
+                  "label_list": "",
+                  "is_benefit": 0,
+                  "is_good": 0,
+                  "is_new": 0,
+                  "virtual_type": 0,
+                  "is_vip": 1,
+                  "min_qty": 1,
+                  "cate_id": "100",
+                  "sort": 0,
+                  "soure_link": "",
+                  "attrs": [
+                    {
+                      "brokerage": 10,
+                      "cost": 3299,
+                      "value2": "64G",
+                      "value1": "深空灰色",
+                      "value3": "WLAN版",
+                      "suk": "深空灰色,64G,WLAN版",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-headphones.png",
+                      "product_price": 3999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 3999,
+                      "quota": 0,
+                      "unique": "fcd734ba",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "深空灰色",
+                        "型号": "WLAN版",
+                        "版本": "64G"
+                      },
+                      "vip_price": 3599,
+                      "stock": 100,
+                      "ot_price": 4799,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 10,
+                      "cost": 3299,
+                      "value2": "64G",
+                      "value1": "深空灰色",
+                      "value3": "蜂窝版",
+                      "suk": "深空灰色,64G,蜂窝版",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-headphones.png",
+                      "product_price": 3999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 3999,
+                      "quota": 0,
+                      "unique": "1aead9ce",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "深空灰色",
+                        "型号": "蜂窝版",
+                        "版本": "64G"
+                      },
+                      "vip_price": 3599,
+                      "stock": 100,
+                      "ot_price": 4799,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 10,
+                      "cost": 3299,
+                      "value2": "256G",
+                      "value1": "深空灰色",
+                      "value3": "WLAN版",
+                      "suk": "深空灰色,256G,WLAN版",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-headphones.png",
+                      "product_price": 3999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 3999,
+                      "quota": 0,
+                      "unique": "0861b6c5",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "深空灰色",
+                        "型号": "WLAN版",
+                        "版本": "256G"
+                      },
+                      "vip_price": 3599,
+                      "stock": 100,
+                      "ot_price": 4799,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 10,
+                      "cost": 3299,
+                      "value2": "256G",
+                      "value1": "深空灰色",
+                      "value3": "蜂窝版",
+                      "suk": "深空灰色,256G,蜂窝版",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-headphones.png",
+                      "product_price": 3999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 3999,
+                      "quota": 0,
+                      "unique": "2ce93ba6",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "深空灰色",
+                        "型号": "蜂窝版",
+                        "版本": "256G"
+                      },
+                      "vip_price": 3599,
+                      "stock": 100,
+                      "ot_price": 4799,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 10,
+                      "cost": 3299,
+                      "value2": "64G",
+                      "value1": "紫色",
+                      "value3": "WLAN版",
+                      "suk": "紫色,64G,WLAN版",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-headphones.png",
+                      "product_price": 3999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 3999,
+                      "quota": 0,
+                      "unique": "c38188d3",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "紫色",
+                        "型号": "WLAN版",
+                        "版本": "64G"
+                      },
+                      "vip_price": 3599,
+                      "stock": 100,
+                      "ot_price": 4799,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 10,
+                      "cost": 3299,
+                      "value2": "64G",
+                      "value1": "紫色",
+                      "value3": "蜂窝版",
+                      "suk": "紫色,64G,蜂窝版",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-headphones.png",
+                      "product_price": 3999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 3999,
+                      "quota": 0,
+                      "unique": "00271626",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "紫色",
+                        "型号": "蜂窝版",
+                        "版本": "64G"
+                      },
+                      "vip_price": 3599,
+                      "stock": 100,
+                      "ot_price": 4799,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 10,
+                      "cost": 3299,
+                      "value2": "256G",
+                      "value1": "紫色",
+                      "value3": "WLAN版",
+                      "suk": "紫色,256G,WLAN版",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-headphones.png",
+                      "product_price": 3999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 3999,
+                      "quota": 0,
+                      "unique": "e610eef6",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "紫色",
+                        "型号": "WLAN版",
+                        "版本": "256G"
+                      },
+                      "vip_price": 3599,
+                      "stock": 100,
+                      "ot_price": 4799,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 10,
+                      "cost": 3299,
+                      "value2": "256G",
+                      "value1": "紫色",
+                      "value3": "蜂窝版",
+                      "suk": "紫色,256G,蜂窝版",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-headphones.png",
+                      "product_price": 3999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 3999,
+                      "quota": 0,
+                      "unique": "8a2bf54d",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "紫色",
+                        "型号": "蜂窝版",
+                        "版本": "256G"
+                      },
+                      "vip_price": 3599,
+                      "stock": 100,
+                      "ot_price": 4799,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 10,
+                      "cost": 3299,
+                      "value2": "64G",
+                      "value1": "星光色",
+                      "value3": "WLAN版",
+                      "suk": "星光色,64G,WLAN版",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-headphones.png",
+                      "product_price": 3999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 3999,
+                      "quota": 0,
+                      "unique": "36810e54",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "星光色",
+                        "型号": "WLAN版",
+                        "版本": "64G"
+                      },
+                      "vip_price": 3599,
+                      "stock": 100,
+                      "ot_price": 4799,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 10,
+                      "cost": 3299,
+                      "value2": "64G",
+                      "value1": "星光色",
+                      "value3": "蜂窝版",
+                      "suk": "星光色,64G,蜂窝版",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-headphones.png",
+                      "product_price": 3999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 3999,
+                      "quota": 0,
+                      "unique": "1ec62878",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "星光色",
+                        "型号": "蜂窝版",
+                        "版本": "64G"
+                      },
+                      "vip_price": 3599,
+                      "stock": 100,
+                      "ot_price": 4799,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 10,
+                      "cost": 3299,
+                      "value2": "256G",
+                      "value1": "星光色",
+                      "value3": "WLAN版",
+                      "suk": "星光色,256G,WLAN版",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-headphones.png",
+                      "product_price": 3999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 3999,
+                      "quota": 0,
+                      "unique": "045c7587",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "星光色",
+                        "型号": "WLAN版",
+                        "版本": "256G"
+                      },
+                      "vip_price": 3599,
+                      "stock": 100,
+                      "ot_price": 4799,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 10,
+                      "cost": 3299,
+                      "value2": "256G",
+                      "value1": "星光色",
+                      "value3": "蜂窝版",
+                      "suk": "星光色,256G,蜂窝版",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-headphones.png",
+                      "product_price": 3999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 3999,
+                      "quota": 0,
+                      "unique": "18e3bd8b",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "星光色",
+                        "型号": "蜂窝版",
+                        "版本": "256G"
+                      },
+                      "vip_price": 3599,
+                      "stock": 100,
+                      "ot_price": 4799,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 10,
+                      "cost": 3299,
+                      "value2": "64G",
+                      "value1": "粉色",
+                      "value3": "WLAN版",
+                      "suk": "粉色,64G,WLAN版",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-headphones.png",
+                      "product_price": 3999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 3999,
+                      "quota": 0,
+                      "unique": "dd59f872",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "粉色",
+                        "型号": "WLAN版",
+                        "版本": "64G"
+                      },
+                      "vip_price": 3599,
+                      "stock": 100,
+                      "ot_price": 4799,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 10,
+                      "cost": 3299,
+                      "value2": "64G",
+                      "value1": "粉色",
+                      "value3": "蜂窝版",
+                      "suk": "粉色,64G,蜂窝版",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-headphones.png",
+                      "product_price": 3999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 3999,
+                      "quota": 0,
+                      "unique": "f707b61e",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "粉色",
+                        "型号": "蜂窝版",
+                        "版本": "64G"
+                      },
+                      "vip_price": 3599,
+                      "stock": 100,
+                      "ot_price": 4799,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 10,
+                      "cost": 3299,
+                      "value2": "256G",
+                      "value1": "粉色",
+                      "value3": "WLAN版",
+                      "suk": "粉色,256G,WLAN版",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-headphones.png",
+                      "product_price": 3999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 3999,
+                      "quota": 0,
+                      "unique": "d92cc632",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "粉色",
+                        "型号": "WLAN版",
+                        "版本": "256G"
+                      },
+                      "vip_price": 3599,
+                      "stock": 100,
+                      "ot_price": 4799,
+                      "bar_code_number": ""
+                    },
+                    {
+                      "brokerage": 10,
+                      "cost": 3299,
+                      "value2": "256G",
+                      "value1": "粉色",
+                      "value3": "蜂窝版",
+                      "suk": "粉色,256G,蜂窝版",
+                      "weight": 1,
+                      "pic": "/local/web-mall/product/nova-product-headphones.png",
+                      "product_price": 3999,
+                      "volume": 1,
+                      "brokerage_two": 5,
+                      "price": 3999,
+                      "quota": 0,
+                      "unique": "8fe3d9d7",
+                      "bar_code": "",
+                      "detail": {
+                        "颜色": "粉色",
+                        "型号": "蜂窝版",
+                        "版本": "256G"
+                      },
+                      "vip_price": 3599,
+                      "stock": 100,
+                      "ot_price": 4799,
+                      "bar_code_number": ""
+                    }
+                  ],
+                  "unit_name": "个",
+                  "video_link": "",
+                  "is_gift": 0,
+                  "vip_product_type": 0,
+                  "spu": "9748975626070",
+                  "vip_price": 3599,
+                  "ficti": 10,
+                  "browse": 0,
+                  "is_virtual": 0,
+                  "give_integral": 1000,
+                  "is_seckill": 0,
+                  "protection_list": "",
+                  "activity": "0,1,2,3",
+                  "freight": 2,
+                  "is_product_type": 1,
+                  "spec_type": 1,
+                  "logistics": [
+                    "1",
+                    "2"
+                  ],
+                  "recommend_image": "",
+                  "is_best": 1,
+                  "is_postage": 0,
+                  "recommend_list": "1,2,3",
+                  "custom_form": "[]",
+                  "is_del": 0,
+                  "store_name": "部分包邮商品",
+                  "vip_product": 0,
+                  "gift_price": "0.00",
+                  "is_limit": 1,
+                  "cost": 3299,
+                  "mer_id": 0,
+                  "command_word": "",
+                  "code_path": "",
+                  "default_sku": "",
+                  "params_list": "",
+                  "slider_image": [
+                    "/local/web-mall/product/nova-product-watch.png"
+                  ],
+                  "presale_start_time": 0,
+                  "presale_day": 1,
+                  "presale": 0,
+                  "is_show": 1,
+                  "postage": 0,
+                  "is_bargain": 0,
+                  "mer_use": 0,
+                  "bar_code": "",
+                  "add_time": 1676283290,
+                  "label_id": "",
+                  "limit_num": 2,
+                  "product_id": "9103"
+                }
+              ]
+            },
+            "tabVal": 1,
+            "brandConfig": {
+              "brandVal": []
+            },
+            "goodsLabel": {
+              "activeValue": [],
+              "list": []
+            },
+            "goodsSort": 0,
+            "productList": {
+              "list": []
+            }
+          },
+          {
+            "selectConfig": {
+              "activeValue": []
+            },
+            "image": "",
+            "numConfig": {
+              "val": 6
+            },
+            "chiild": [
+              {
+                "val": "好物好价",
+                "pla": "选填，不超过四个字",
+                "max": 4,
+                "title": "标题"
+              },
+              {
+                "val": "爆款热卖",
+                "pla": "选填，不超过四个字",
+                "max": 4,
+                "title": "简介"
+              }
+            ],
+            "goodsList": {
+              "max": 20,
+              "list": []
+            },
+            "tabVal": 1,
+            "brandConfig": {
+              "brandVal": []
+            },
+            "goodsLabel": {
+              "activeValue": [],
+              "list": []
+            },
+            "goodsSort": 0,
+            "productList": {
+              "list": []
+            }
+          },
+          {
+            "selectConfig": {
+              "activeValue": []
+            },
+            "image": "",
+            "numConfig": {
+              "val": 6
+            },
+            "chiild": [
+              {
+                "val": "鞋靴箱包",
+                "pla": "选填，不超过四个字",
+                "max": 4,
+                "title": "标题"
+              },
+              {
+                "val": "爆款热卖",
+                "pla": "选填，不超过四个字",
+                "max": 4,
+                "title": "简介"
+              }
+            ],
+            "goodsList": {
+              "max": 20,
+              "list": []
+            },
+            "tabVal": 1,
+            "brandConfig": {
+              "brandVal": []
+            },
+            "goodsLabel": {
+              "activeValue": [],
+              "list": []
+            },
+            "goodsSort": 0,
+            "productList": {
+              "list": []
+            }
+          },
+          {
+            "selectConfig": {
+              "activeValue": []
+            },
+            "image": "",
+            "numConfig": {
+              "val": 6
+            },
+            "chiild": [
+              {
+                "val": "鞋靴箱包",
+                "pla": "选填，不超过四个字",
+                "max": 4,
+                "title": "标题"
+              },
+              {
+                "val": "爆款热卖",
+                "pla": "选填，不超过四个字",
+                "max": 4,
+                "title": "简介"
+              }
+            ],
+            "goodsList": {
+              "max": 20,
+              "list": []
+            },
+            "tabVal": 1,
+            "brandConfig": {
+              "brandVal": []
+            },
+            "goodsLabel": {
+              "activeValue": [],
+              "list": []
+            },
+            "goodsSort": 0,
+            "productList": {
+              "list": []
+            }
+          }
+        ],
+        "tabCur": 0,
+        "classList": []
+      },
+      "componentBgConfig": {
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#FFFFFF"
+            },
+            {
+              "item": "#FFFFFF"
+            }
+          ],
+          "color": [
+            {
+              "item": "#FFFFFF"
+            },
+            {
+              "item": "#FFFFFF"
+            }
+          ],
+          "title": "背景颜色"
+        },
+        "tabList": [
+          {
+            "name": "颜色"
+          },
+          {
+            "name": "图片"
+          }
+        ],
+        "tabVal": 0,
+        "colorDirection": {
+          "tabList": [
+            {
+              "name": "横向"
+            },
+            {
+              "name": "纵向"
+            },
+            {
+              "name": "左斜"
+            },
+            {
+              "name": "右斜"
+            }
+          ],
+          "tabVal": 0,
+          "title": "渐变方向"
+        },
+        "title": "背景设置",
+        "imageConfig": {
+          "name": "上传图片",
+          "header": "背景图片",
+          "title": "",
+          "type": "code",
+          "url": "",
+          "info": "建议尺寸：750px * 400px"
+        }
+      },
+      "textColor": {
+        "default": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "color": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "title": "选中文字"
+      },
+      "isHide": false,
+      "paddingConfig": {
+        "val": 8,
+        "min": 0,
+        "valList": [
+          {
+            "val": 8
+          },
+          {
+            "val": 8
+          },
+          {
+            "val": 8
+          },
+          {
+            "val": 8
+          }
+        ],
+        "isAll": true,
+        "title": "内边距"
+      },
+      "titleCart": "购物车按钮",
+      "titleRight": "选项卡样式",
+      "textColor2": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "title": "选中文字"
+      },
+      "titleCurrency": "通用样式",
+      "textColor3": {
+        "default": [
+          {
+            "item": "#FFFFFF"
+          }
+        ],
+        "color": [
+          {
+            "item": "#FFFFFF"
+          }
+        ],
+        "title": "选中文字"
+      },
+      "name": "promotionList",
+      "bntStyleConfig": {
+        "tabVal": 0,
+        "title": "按钮样式",
+        "typeFrom": "bnt"
+      },
+      "toneConfig": {
+        "tabList": [
+          {
+            "name": "跟随主题风格"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 1,
+        "title": "色调"
+      },
+      "fillet": {
+        "valName": "圆角值",
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          }
+        ],
+        "title": "背景圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "desc": "商品选项卡",
+      "decorateColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          },
+          {
+            "item": "#FF7931"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          },
+          {
+            "item": "#FF7931"
+          }
+        ],
+        "title": "装饰元素"
+      }
+    },
+    "1772508227561008": {
+      "marginConfig": {
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 5
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 10
+          }
+        ],
+        "max": 100,
+        "isAll": true,
+        "title": "外边距"
+      },
+      "cname": "富文本",
+      "zIndexConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "组件上浮"
+      },
+      "richText": {
+        "val": "<p data-we-empty-p=\"\" style=\"text-align:center;\"><b><font color=\"#333333\" size=\"3\">————&nbsp; 猜你喜欢&nbsp; ————</font></b></p>"
+      },
+      "isHide": false,
+      "titleLeft": "富文本内容",
+      "borderConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "title": "边框颜色"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "widthConfig": {
+          "val": 1,
+          "min": 1,
+          "title": "边框粗细"
+        },
+        "styleConfig": {
+          "tabList": [
+            {
+              "name": "实线",
+              "style": "solid"
+            },
+            {
+              "name": "虚线",
+              "style": "dashed"
+            },
+            {
+              "name": "点状",
+              "style": "dotted"
+            }
+          ],
+          "tabVal": 0,
+          "title": "边框样式"
+        },
+        "tabVal": 0,
+        "title": "边框设置"
+      },
+      "paddingConfig": {
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "max": 100,
+        "isAll": false,
+        "title": "内边距"
+      },
+      "shadowConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "title": "阴影颜色"
+        },
+        "spreadConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "扩展半径"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "blurConfig": {
+          "val": 10,
+          "min": 0,
+          "title": "模糊半径"
+        },
+        "tabVal": 0,
+        "xConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "X轴偏移"
+        },
+        "title": "阴影设置",
+        "yConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "Y轴偏移"
+        }
+      },
+      "titleRight": "通用样式",
+      "bgColor": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "name": "bgColor",
+        "title": "组件背景"
+      },
+      "bottomBgColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "name": "bgColor",
+        "title": "底部背景"
+      },
+      "name": "richText",
+      "setUp": {
+        "tabVal": 1
+      },
+      "c_common_style": {
+        "color2": "rgba(255,255,255,1)",
+        "color": "rgba(255,255,255,1)",
+        "lr": 0,
+        "type": 0
+      },
+      "fillet": {
+        "valName": "圆角值",
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "title": "背景圆角",
+        "type": 1,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "id": "id1772508227561008",
+      "timestamp": 1772508227561008
+    },
+    "1772508227561009": {
+      "typeConfig": {
+        "activeValue": 1,
+        "title": "选择方式",
+        "list": [
+          {
+            "activeValue": 1,
+            "title": "指定商品"
+          },
+          {
+            "activeValue": 3,
+            "title": "指定分类"
+          },
+          {
+            "activeValue": 4,
+            "title": "商品标签"
+          }
+        ]
+      },
+      "bntBgColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          },
+          {
+            "item": "#FF7931"
+          }
+        ],
+        "color": [
+          {
+            "item": "#FF448F"
+          },
+          {
+            "item": "#FF448F"
+          }
+        ],
+        "name": "bntBgColor",
+        "title": "按钮颜色"
+      },
+      "styleConfig": {
+        "tabList": [
+          {
+            "name": "单列展示"
+          },
+          {
+            "name": "两列展示"
+          },
+          {
+            "name": "三列展示"
+          },
+          {
+            "name": "两列展示"
+          },
+          {
+            "name": "大图展示"
+          },
+          {
+            "name": "左右滑动"
+          }
+        ],
+        "tabVal": 1,
+        "title": "选择风格"
+      },
+      "cname": "商品列表",
+      "goodsList": {
+        "max": 20,
+        "list": [
+          {
+            "presale_end_time": 0,
+            "limit_type": 0,
+            "is_sub": 0,
+            "temp_id": 0,
+            "product_price": "269.00",
+            "sales": 0,
+            "price": 50,
+            "is_hot": 0,
+            "cate_name": "服饰鞋包",
+            "id": "9102",
+            "keyword": "",
+            "stock": 5,
+            "ot_price": 60,
+            "image": "/local/web-mall/product/nova-product-headphones.png",
+            "store_info": "",
+            "label_list": "",
+            "is_benefit": 0,
+            "is_good": 0,
+            "is_new": 0,
+            "virtual_type": 0,
+            "is_vip": 0,
+            "min_qty": 1,
+            "cate_id": "201",
+            "sort": 0,
+            "soure_link": "",
+            "attrs": [
+              {
+                "brokerage": 0,
+                "cost": 219,
+                "value2": "46mm",
+                "value1": "黑色",
+                "suk": "黑色,46mm",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-watch.png",
+                "product_price": 269,
+                "volume": 1,
+                "brokerage_two": 0,
+                "price": 269,
+                "quota": 0,
+                "unique": "11c60075",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "黑色",
+                  "直径": "46mm"
+                },
+                "vip_price": 0,
+                "stock": 100,
+                "ot_price": 359,
+                "bar_code_number": ""
+              }
+            ],
+            "unit_name": "件",
+            "video_link": "",
+            "is_gift": 0,
+            "vip_product_type": 0,
+            "spu": "5254981082521",
+            "vip_price": 0,
+            "ficti": 30,
+            "browse": 0,
+            "is_virtual": 0,
+            "give_integral": 100,
+            "is_seckill": 0,
+            "protection_list": "",
+            "activity": "0,1,2,3",
+            "freight": 2,
+            "is_product_type": 1,
+            "spec_type": 1,
+            "logistics": [
+              "1",
+              "2"
+            ],
+            "recommend_image": "",
+            "is_best": 1,
+            "is_postage": 0,
+            "recommend_list": "1,2",
+            "custom_form": "[]",
+            "is_del": 0,
+            "store_name": "全国包邮商品",
+            "vip_product": 0,
+            "gift_price": "0.00",
+            "is_limit": 0,
+            "cost": 219,
+            "mer_id": 0,
+            "command_word": "",
+            "code_path": "",
+            "default_sku": "",
+            "params_list": "",
+            "slider_image": [
+              "/local/web-mall/product/nova-product-headphones.png"
+            ],
+            "presale_start_time": 0,
+            "presale_day": 1,
+            "presale": 0,
+            "is_show": 1,
+            "postage": 0,
+            "is_bargain": 0,
+            "mer_use": 0,
+            "bar_code": "",
+            "add_time": 1676281988,
+            "label_id": "",
+            "limit_num": 0,
+            "product_id": "9102"
+          },
+          {
+            "presale_end_time": 1703952000,
+            "limit_type": 1,
+            "is_sub": 1,
+            "temp_id": 0,
+            "product_price": "1999.00",
+            "sales": 0,
+            "price": 100,
+            "is_hot": 0,
+            "cate_name": "手机通讯",
+            "id": "9101",
+            "keyword": "",
+            "stock": 8,
+            "ot_price": 120,
+            "image": "/local/web-mall/product/nova-product-sneaker.png",
+            "store_info": "",
+            "label_list": "",
+            "is_benefit": 0,
+            "is_good": 0,
+            "is_new": 0,
+            "virtual_type": 0,
+            "is_vip": 1,
+            "min_qty": 1,
+            "cate_id": "101",
+            "sort": 0,
+            "soure_link": "",
+            "attrs": [
+              {
+                "brokerage": 10,
+                "cost": 1699,
+                "value1": "银色",
+                "suk": "银色",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-sneaker.png",
+                "product_price": 1999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 1999,
+                "quota": 0,
+                "unique": "318d6620",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "银色"
+                },
+                "vip_price": 1988,
+                "stock": 100,
+                "ot_price": 2199,
+                "bar_code_number": ""
+              }
+            ],
+            "unit_name": "套",
+            "video_link": "",
+            "is_gift": 0,
+            "vip_product_type": 0,
+            "spu": "5152534940292",
+            "vip_price": 1988,
+            "ficti": 11,
+            "browse": 0,
+            "is_virtual": 0,
+            "give_integral": 1500,
+            "is_seckill": 0,
+            "protection_list": "",
+            "activity": "0,1,2,3",
+            "freight": 2,
+            "is_product_type": 1,
+            "spec_type": 1,
+            "logistics": [
+              "1",
+              "2"
+            ],
+            "recommend_image": "",
+            "is_best": 1,
+            "is_postage": 0,
+            "recommend_list": "1",
+            "custom_form": "[]",
+            "is_del": 0,
+            "store_name": "按件运费商品",
+            "vip_product": 0,
+            "gift_price": "0.00",
+            "is_limit": 1,
+            "cost": 1699,
+            "mer_id": 0,
+            "command_word": "",
+            "code_path": "",
+            "default_sku": "",
+            "params_list": "",
+            "slider_image": [
+              "/local/web-mall/product/nova-product-sneaker.png"
+            ],
+            "presale_start_time": 1676131200,
+            "presale_day": 10,
+            "presale": 1,
+            "is_show": 1,
+            "postage": 1,
+            "is_bargain": 0,
+            "mer_use": 0,
+            "bar_code": "",
+            "add_time": 1676281443,
+            "label_id": "",
+            "limit_num": 1,
+            "product_id": "9101"
+          },
+          {
+            "presale_end_time": 0,
+            "limit_type": 2,
+            "is_sub": 0,
+            "temp_id": 0,
+            "product_price": "2299.00",
+            "sales": 0,
+            "price": 30,
+            "is_hot": 0,
+            "cate_name": "手机数码",
+            "id": "9103",
+            "keyword": "",
+            "stock": 5,
+            "ot_price": 36,
+            "image": "/local/web-mall/product/nova-product-watch.png",
+            "store_info": "",
+            "label_list": "",
+            "is_benefit": 0,
+            "is_good": 0,
+            "is_new": 0,
+            "virtual_type": 0,
+            "is_vip": 1,
+            "min_qty": 1,
+            "cate_id": "100",
+            "sort": 0,
+            "soure_link": "",
+            "attrs": [
+              {
+                "brokerage": 0,
+                "cost": 2099,
+                "value2": "8+128",
+                "value1": "冰冰蓝",
+                "suk": "冰冰蓝,8+128",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-bag.png",
+                "product_price": 2299,
+                "volume": 1,
+                "brokerage_two": 0,
+                "price": 2299,
+                "quota": 0,
+                "unique": "a1a5e606",
+                "bar_code": "123123",
+                "detail": {
+                  "颜色": "冰冰蓝",
+                  "机型": "8+128"
+                },
+                "vip_price": 2288,
+                "stock": 100,
+                "ot_price": 2899,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 0,
+                "cost": 2099,
+                "value2": "8+256",
+                "value1": "冰冰蓝",
+                "suk": "冰冰蓝,8+256",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-bag.png",
+                "product_price": 2299,
+                "volume": 1,
+                "brokerage_two": 0,
+                "price": 2299,
+                "quota": 0,
+                "unique": "3023a2cc",
+                "bar_code": "123123",
+                "detail": {
+                  "颜色": "冰冰蓝",
+                  "机型": "8+256"
+                },
+                "vip_price": 2288,
+                "stock": 100,
+                "ot_price": 2899,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 0,
+                "cost": 2099,
+                "value2": "8+128",
+                "value1": "小白裙",
+                "suk": "小白裙,8+128",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-bag.png",
+                "product_price": 2299,
+                "volume": 1,
+                "brokerage_two": 0,
+                "price": 2299,
+                "quota": 0,
+                "unique": "a918ea81",
+                "bar_code": "123123",
+                "detail": {
+                  "颜色": "小白裙",
+                  "机型": "8+128"
+                },
+                "vip_price": 2288,
+                "stock": 100,
+                "ot_price": 2899,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 0,
+                "cost": 2099,
+                "value2": "8+256",
+                "value1": "小白裙",
+                "suk": "小白裙,8+256",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-bag.png",
+                "product_price": 2299,
+                "volume": 1,
+                "brokerage_two": 0,
+                "price": 2299,
+                "quota": 0,
+                "unique": "fdc24d0f",
+                "bar_code": "123123",
+                "detail": {
+                  "颜色": "小白裙",
+                  "机型": "8+256"
+                },
+                "vip_price": 2288,
+                "stock": 100,
+                "ot_price": 2899,
+                "bar_code_number": ""
+              }
+            ],
+            "unit_name": "个",
+            "video_link": "",
+            "is_gift": 0,
+            "vip_product_type": 0,
+            "spu": "5399565077794",
+            "vip_price": 2288,
+            "ficti": 18,
+            "browse": 0,
+            "is_virtual": 0,
+            "give_integral": 2100,
+            "is_seckill": 0,
+            "protection_list": "",
+            "activity": "0,1,2,3",
+            "freight": 2,
+            "is_product_type": 1,
+            "spec_type": 1,
+            "logistics": [
+              "1",
+              "2"
+            ],
+            "recommend_image": "",
+            "is_best": 1,
+            "is_postage": 0,
+            "recommend_list": "",
+            "custom_form": "[]",
+            "is_del": 0,
+            "store_name": "部分包邮商品",
+            "vip_product": 0,
+            "gift_price": "0.00",
+            "is_limit": 1,
+            "cost": 2099,
+            "mer_id": 0,
+            "command_word": "",
+            "code_path": "",
+            "default_sku": "",
+            "params_list": "",
+            "slider_image": [
+              "/local/web-mall/product/nova-product-watch.png"
+            ],
+            "presale_start_time": 0,
+            "presale_day": 1,
+            "presale": 0,
+            "is_show": 1,
+            "postage": 0,
+            "is_bargain": 0,
+            "mer_use": 0,
+            "bar_code": "",
+            "add_time": 1676280949,
+            "label_id": "",
+            "limit_num": 2,
+            "product_id": "9103"
+          },
+          {
+            "presale_end_time": 0,
+            "limit_type": 2,
+            "is_sub": 1,
+            "temp_id": 0,
+            "product_price": "3999.00",
+            "sales": 0,
+            "price": 50,
+            "is_hot": 0,
+            "cate_name": "服饰鞋包",
+            "id": "9102",
+            "keyword": "",
+            "stock": 5,
+            "ot_price": 60,
+            "image": "/local/web-mall/product/nova-product-headphones.png",
+            "store_info": "",
+            "label_list": "",
+            "is_benefit": 0,
+            "is_good": 0,
+            "is_new": 0,
+            "virtual_type": 0,
+            "is_vip": 1,
+            "min_qty": 1,
+            "cate_id": "201",
+            "sort": 0,
+            "soure_link": "",
+            "attrs": [
+              {
+                "brokerage": 10,
+                "cost": 3299,
+                "value2": "64G",
+                "value1": "深空灰色",
+                "value3": "WLAN版",
+                "suk": "深空灰色,64G,WLAN版",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-headphones.png",
+                "product_price": 3999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 3999,
+                "quota": 0,
+                "unique": "fcd734ba",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "深空灰色",
+                  "型号": "WLAN版",
+                  "版本": "64G"
+                },
+                "vip_price": 3599,
+                "stock": 100,
+                "ot_price": 4799,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 10,
+                "cost": 3299,
+                "value2": "64G",
+                "value1": "深空灰色",
+                "value3": "蜂窝版",
+                "suk": "深空灰色,64G,蜂窝版",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-headphones.png",
+                "product_price": 3999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 3999,
+                "quota": 0,
+                "unique": "1aead9ce",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "深空灰色",
+                  "型号": "蜂窝版",
+                  "版本": "64G"
+                },
+                "vip_price": 3599,
+                "stock": 100,
+                "ot_price": 4799,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 10,
+                "cost": 3299,
+                "value2": "256G",
+                "value1": "深空灰色",
+                "value3": "WLAN版",
+                "suk": "深空灰色,256G,WLAN版",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-headphones.png",
+                "product_price": 3999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 3999,
+                "quota": 0,
+                "unique": "0861b6c5",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "深空灰色",
+                  "型号": "WLAN版",
+                  "版本": "256G"
+                },
+                "vip_price": 3599,
+                "stock": 100,
+                "ot_price": 4799,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 10,
+                "cost": 3299,
+                "value2": "256G",
+                "value1": "深空灰色",
+                "value3": "蜂窝版",
+                "suk": "深空灰色,256G,蜂窝版",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-headphones.png",
+                "product_price": 3999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 3999,
+                "quota": 0,
+                "unique": "2ce93ba6",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "深空灰色",
+                  "型号": "蜂窝版",
+                  "版本": "256G"
+                },
+                "vip_price": 3599,
+                "stock": 100,
+                "ot_price": 4799,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 10,
+                "cost": 3299,
+                "value2": "64G",
+                "value1": "紫色",
+                "value3": "WLAN版",
+                "suk": "紫色,64G,WLAN版",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-headphones.png",
+                "product_price": 3999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 3999,
+                "quota": 0,
+                "unique": "c38188d3",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "紫色",
+                  "型号": "WLAN版",
+                  "版本": "64G"
+                },
+                "vip_price": 3599,
+                "stock": 100,
+                "ot_price": 4799,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 10,
+                "cost": 3299,
+                "value2": "64G",
+                "value1": "紫色",
+                "value3": "蜂窝版",
+                "suk": "紫色,64G,蜂窝版",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-headphones.png",
+                "product_price": 3999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 3999,
+                "quota": 0,
+                "unique": "00271626",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "紫色",
+                  "型号": "蜂窝版",
+                  "版本": "64G"
+                },
+                "vip_price": 3599,
+                "stock": 100,
+                "ot_price": 4799,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 10,
+                "cost": 3299,
+                "value2": "256G",
+                "value1": "紫色",
+                "value3": "WLAN版",
+                "suk": "紫色,256G,WLAN版",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-headphones.png",
+                "product_price": 3999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 3999,
+                "quota": 0,
+                "unique": "e610eef6",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "紫色",
+                  "型号": "WLAN版",
+                  "版本": "256G"
+                },
+                "vip_price": 3599,
+                "stock": 100,
+                "ot_price": 4799,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 10,
+                "cost": 3299,
+                "value2": "256G",
+                "value1": "紫色",
+                "value3": "蜂窝版",
+                "suk": "紫色,256G,蜂窝版",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-headphones.png",
+                "product_price": 3999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 3999,
+                "quota": 0,
+                "unique": "8a2bf54d",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "紫色",
+                  "型号": "蜂窝版",
+                  "版本": "256G"
+                },
+                "vip_price": 3599,
+                "stock": 100,
+                "ot_price": 4799,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 10,
+                "cost": 3299,
+                "value2": "64G",
+                "value1": "星光色",
+                "value3": "WLAN版",
+                "suk": "星光色,64G,WLAN版",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-headphones.png",
+                "product_price": 3999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 3999,
+                "quota": 0,
+                "unique": "36810e54",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "星光色",
+                  "型号": "WLAN版",
+                  "版本": "64G"
+                },
+                "vip_price": 3599,
+                "stock": 100,
+                "ot_price": 4799,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 10,
+                "cost": 3299,
+                "value2": "64G",
+                "value1": "星光色",
+                "value3": "蜂窝版",
+                "suk": "星光色,64G,蜂窝版",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-headphones.png",
+                "product_price": 3999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 3999,
+                "quota": 0,
+                "unique": "1ec62878",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "星光色",
+                  "型号": "蜂窝版",
+                  "版本": "64G"
+                },
+                "vip_price": 3599,
+                "stock": 100,
+                "ot_price": 4799,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 10,
+                "cost": 3299,
+                "value2": "256G",
+                "value1": "星光色",
+                "value3": "WLAN版",
+                "suk": "星光色,256G,WLAN版",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-headphones.png",
+                "product_price": 3999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 3999,
+                "quota": 0,
+                "unique": "045c7587",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "星光色",
+                  "型号": "WLAN版",
+                  "版本": "256G"
+                },
+                "vip_price": 3599,
+                "stock": 100,
+                "ot_price": 4799,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 10,
+                "cost": 3299,
+                "value2": "256G",
+                "value1": "星光色",
+                "value3": "蜂窝版",
+                "suk": "星光色,256G,蜂窝版",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-headphones.png",
+                "product_price": 3999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 3999,
+                "quota": 0,
+                "unique": "18e3bd8b",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "星光色",
+                  "型号": "蜂窝版",
+                  "版本": "256G"
+                },
+                "vip_price": 3599,
+                "stock": 100,
+                "ot_price": 4799,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 10,
+                "cost": 3299,
+                "value2": "64G",
+                "value1": "粉色",
+                "value3": "WLAN版",
+                "suk": "粉色,64G,WLAN版",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-headphones.png",
+                "product_price": 3999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 3999,
+                "quota": 0,
+                "unique": "dd59f872",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "粉色",
+                  "型号": "WLAN版",
+                  "版本": "64G"
+                },
+                "vip_price": 3599,
+                "stock": 100,
+                "ot_price": 4799,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 10,
+                "cost": 3299,
+                "value2": "64G",
+                "value1": "粉色",
+                "value3": "蜂窝版",
+                "suk": "粉色,64G,蜂窝版",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-headphones.png",
+                "product_price": 3999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 3999,
+                "quota": 0,
+                "unique": "f707b61e",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "粉色",
+                  "型号": "蜂窝版",
+                  "版本": "64G"
+                },
+                "vip_price": 3599,
+                "stock": 100,
+                "ot_price": 4799,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 10,
+                "cost": 3299,
+                "value2": "256G",
+                "value1": "粉色",
+                "value3": "WLAN版",
+                "suk": "粉色,256G,WLAN版",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-headphones.png",
+                "product_price": 3999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 3999,
+                "quota": 0,
+                "unique": "d92cc632",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "粉色",
+                  "型号": "WLAN版",
+                  "版本": "256G"
+                },
+                "vip_price": 3599,
+                "stock": 100,
+                "ot_price": 4799,
+                "bar_code_number": ""
+              },
+              {
+                "brokerage": 10,
+                "cost": 3299,
+                "value2": "256G",
+                "value1": "粉色",
+                "value3": "蜂窝版",
+                "suk": "粉色,256G,蜂窝版",
+                "weight": 1,
+                "pic": "/local/web-mall/product/nova-product-headphones.png",
+                "product_price": 3999,
+                "volume": 1,
+                "brokerage_two": 5,
+                "price": 3999,
+                "quota": 0,
+                "unique": "8fe3d9d7",
+                "bar_code": "",
+                "detail": {
+                  "颜色": "粉色",
+                  "型号": "蜂窝版",
+                  "版本": "256G"
+                },
+                "vip_price": 3599,
+                "stock": 100,
+                "ot_price": 4799,
+                "bar_code_number": ""
+              }
+            ],
+            "unit_name": "个",
+            "video_link": "",
+            "is_gift": 0,
+            "vip_product_type": 0,
+            "spu": "9748975626070",
+            "vip_price": 3599,
+            "ficti": 10,
+            "browse": 0,
+            "is_virtual": 0,
+            "give_integral": 1000,
+            "is_seckill": 0,
+            "protection_list": "",
+            "activity": "0,1,2,3",
+            "freight": 2,
+            "is_product_type": 1,
+            "spec_type": 1,
+            "logistics": [
+              "1",
+              "2"
+            ],
+            "recommend_image": "",
+            "is_best": 1,
+            "is_postage": 0,
+            "recommend_list": "1,2,3",
+            "custom_form": "[]",
+            "is_del": 0,
+            "store_name": "全国包邮商品",
+            "vip_product": 0,
+            "gift_price": "0.00",
+            "is_limit": 1,
+            "cost": 3299,
+            "mer_id": 0,
+            "command_word": "",
+            "code_path": "",
+            "default_sku": "",
+            "params_list": "",
+            "slider_image": [
+              "/local/web-mall/product/nova-product-headphones.png"
+            ],
+            "presale_start_time": 0,
+            "presale_day": 1,
+            "presale": 0,
+            "is_show": 1,
+            "postage": 0,
+            "is_bargain": 0,
+            "mer_use": 0,
+            "bar_code": "",
+            "add_time": 1676283290,
+            "label_id": "",
+            "limit_num": 2,
+            "product_id": "9102"
+          }
+        ]
+      },
+      "zIndexConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "组件上浮"
+      },
+      "goodsSort": {
+        "tabList": [
+          {
+            "name": "综合"
+          },
+          {
+            "name": "销量"
+          },
+          {
+            "name": "价格"
+          }
+        ],
+        "tabVal": 1,
+        "title": "商品排序"
+      },
+      "titleLeft": "列表设置",
+      "cartConfig": {
+        "tabList": [
+          {
+            "name": "显示"
+          },
+          {
+            "name": "隐藏"
+          }
+        ],
+        "tabVal": 0,
+        "title": "是否显示"
+      },
+      "borderConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "title": "边框颜色"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "widthConfig": {
+          "val": 1,
+          "min": 1,
+          "title": "边框粗细"
+        },
+        "styleConfig": {
+          "tabList": [
+            {
+              "name": "实线",
+              "style": "solid"
+            },
+            {
+              "name": "虚线",
+              "style": "dashed"
+            },
+            {
+              "name": "点状",
+              "style": "dotted"
+            }
+          ],
+          "tabVal": 0,
+          "title": "边框样式"
+        },
+        "tabVal": 0,
+        "title": "边框设置"
+      },
+      "shadowConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "color": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "title": "阴影颜色"
+        },
+        "spreadConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "扩展半径"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "blurConfig": {
+          "val": 10,
+          "min": 0,
+          "title": "模糊半径"
+        },
+        "tabVal": 0,
+        "xConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "X轴偏移"
+        },
+        "title": "阴影设置",
+        "yConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "Y轴偏移"
+        }
+      },
+      "bottomBgColor": {
+        "default": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "color": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "title": "底部背景"
+      },
+      "soldNumColor": {
+        "default": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "color": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "name": "soldNumColor",
+        "title": "已售数量"
+      },
+      "toneCartConfig": {
+        "tabList": [
+          {
+            "name": "跟随主题风格"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 0,
+        "title": "色调"
+      },
+      "setUp": {
+        "tabVal": 1
+      },
+      "goodsLabel": {
+        "activeValue": [],
+        "title": "商品标签",
+        "list": []
+      },
+      "id": "id1772508227561009",
+      "goodsName": {
+        "tabList": [
+          {
+            "name": "加粗",
+            "style": "bold"
+          },
+          {
+            "name": "正常",
+            "style": "normal"
+          }
+        ],
+        "tabVal": 1,
+        "title": "商品名称"
+      },
+      "classList": {
+        "title": "商品分类",
+        "classVal": []
+      },
+      "timestamp": 1772508227561009,
+      "filletImg": {
+        "valName": "圆角值",
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "title": "图片圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "bntConfig": {
+        "tabList": [
+          {
+            "name": "进入商品详情页"
+          },
+          {
+            "name": "商品加购"
+          }
+        ],
+        "tabVal": 1,
+        "title": "按钮效果"
+      },
+      "goodsPriceColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#FF448F"
+          }
+        ],
+        "name": "goodsPriceColor",
+        "title": "商品价格"
+      },
+      "checkboxInfo": {
+        "name": "checkboxInfo",
+        "title": "展示信息",
+        "type": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "list": [
+          {
+            "name": "商品名称",
+            "id": 0
+          },
+          {
+            "name": "商品标签",
+            "id": 1
+          },
+          {
+            "name": "商品价格",
+            "id": 2
+          },
+          {
+            "name": "商品销量",
+            "id": 3
+          },
+          {
+            "name": "商品评分",
+            "id": 4
+          },
+          {
+            "name": "会员价格",
+            "id": 5
+          }
+        ]
+      },
+      "marginConfig": {
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 5
+          },
+          {
+            "val": 10
+          }
+        ],
+        "isAll": true,
+        "title": "外边距"
+      },
+      "titleGoods": "商品设置",
+      "scoreColor": {
+        "default": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "color": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "name": "scoreColor",
+        "title": "评分颜色"
+      },
+      "moduleColor": {
+        "default": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "title": "组件背景"
+      },
+      "componentBgConfig": {
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#FFFFFF"
+            },
+            {
+              "item": "#FFFFFF"
+            }
+          ],
+          "color": [
+            {
+              "item": "#FFFFFF"
+            },
+            {
+              "item": "#FFFFFF"
+            }
+          ],
+          "title": "背景颜色"
+        },
+        "tabList": [
+          {
+            "name": "颜色"
+          },
+          {
+            "name": "图片"
+          }
+        ],
+        "tabVal": 0,
+        "colorDirection": {
+          "tabList": [
+            {
+              "name": "横向"
+            },
+            {
+              "name": "纵向"
+            },
+            {
+              "name": "左斜"
+            },
+            {
+              "name": "右斜"
+            }
+          ],
+          "tabVal": 0,
+          "title": "渐变方向"
+        },
+        "title": "背景设置",
+        "imageConfig": {
+          "name": "上传图片",
+          "header": "背景图片",
+          "title": "",
+          "type": "code",
+          "url": "",
+          "info": "建议尺寸：750px * 400px"
+        }
+      },
+      "isHide": false,
+      "titleContents": "显示内容",
+      "paddingConfig": {
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 10
+          }
+        ],
+        "isAll": true,
+        "title": "内边距"
+      },
+      "titleCart": "购物车按钮",
+      "titleRight": "商品样式",
+      "goodsNameColor": {
+        "default": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "color": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "name": "goodsNameColor",
+        "title": "商品名称"
+      },
+      "titleCurrency": "通用样式",
+      "name": "goodList",
+      "numberConfig": {
+        "val": 4,
+        "min": 1,
+        "title": "商品数量"
+      },
+      "bntStyleConfig": {
+        "tabVal": 0,
+        "title": "按钮样式"
+      },
+      "toneConfig": {
+        "tabList": [
+          {
+            "name": "跟随主题风格"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 0,
+        "title": "色调"
+      },
+      "fillet": {
+        "valName": "圆角值",
+        "val": 8,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 8
+          },
+          {
+            "val": 8
+          }
+        ],
+        "title": "背景圆角",
+        "type": 1,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "productList": {
+        "title": "商品列表",
+        "list": []
+      },
+      "desc": "商品列表介绍"
+    },
+    "1782177517295000": {
+      "typeConfig": {
+        "activeValue": 1,
+        "title": "选择方式",
+        "list": [
+          {
+            "activeValue": 1,
+            "title": "指定商品"
+          },
+          {
+            "activeValue": 3,
+            "title": "指定分类"
+          },
+          {
+            "activeValue": 4,
+            "title": "商品标签"
+          }
+        ]
+      },
+      "activeTxtColor": {
+        "default": [
+          {
+            "item": "#F62C2C"
+          }
+        ],
+        "color": [
+          {
+            "item": "#282828"
+          }
+        ],
+        "name": "txtColor",
+        "title": "选中文字颜色"
+      },
+      "styleConfig": {
+        "tabList": [
+          {
+            "name": "单列展示"
+          },
+          {
+            "name": "两列展示"
+          },
+          {
+            "name": "三列展示"
+          },
+          {
+            "name": "两列展示"
+          },
+          {
+            "name": "大图展示"
+          },
+          {
+            "name": "左右滑动"
+          }
+        ],
+        "tabVal": 1,
+        "title": "选择风格"
+      },
+      "goodsList": {
+        "max": 20,
+        "list": []
+      },
+      "goodsSort": {
+        "tabList": [
+          {
+            "name": "综合"
+          },
+          {
+            "name": "销量"
+          },
+          {
+            "name": "价格"
+          }
+        ],
+        "tabVal": 1,
+        "title": "商品排序"
+      },
+      "bottomConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "下边距"
+      },
+      "mbConfig": {
+        "val": 25,
+        "min": 0,
+        "title": "页面下间距"
+      },
+      "cartConfig": {
+        "tabList": [
+          {
+            "name": "显示"
+          },
+          {
+            "name": "隐藏"
+          }
+        ],
+        "tabVal": 0,
+        "title": "是否显示"
+      },
+      "borderConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "title": "边框颜色"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "widthConfig": {
+          "val": 1,
+          "min": 1,
+          "title": "边框粗细"
+        },
+        "styleConfig": {
+          "tabList": [
+            {
+              "name": "实线",
+              "style": "solid"
+            },
+            {
+              "name": "虚线",
+              "style": "dashed"
+            },
+            {
+              "name": "点状",
+              "style": "dotted"
+            }
+          ],
+          "tabVal": 0,
+          "title": "边框样式"
+        },
+        "tabVal": 0,
+        "title": "边框设置"
+      },
+      "shadowConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "color": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "title": "阴影颜色"
+        },
+        "spreadConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "扩展半径"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "blurConfig": {
+          "val": 10,
+          "min": 0,
+          "title": "模糊半径"
+        },
+        "tabVal": 0,
+        "xConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "X轴偏移"
+        },
+        "title": "阴影设置",
+        "yConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "Y轴偏移"
+        }
+      },
+      "soldNumColor": {
+        "default": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "color": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "name": "soldNumColor",
+        "title": "已售数量"
+      },
+      "setUp": {
+        "tabVal": 0
+      },
+      "txtColor": {
+        "default": [
+          {
+            "item": "#282828"
+          }
+        ],
+        "color": [
+          {
+            "item": "#666666"
+          }
+        ],
+        "name": "txtColor",
+        "title": "文字颜色"
+      },
+      "id": "idundefined",
+      "goodsName": {
+        "tabList": [
+          {
+            "name": "加粗",
+            "style": "bold"
+          },
+          {
+            "name": "正常",
+            "style": "normal"
+          }
+        ],
+        "tabVal": 1,
+        "title": "商品名称"
+      },
+      "filletImg": {
+        "valName": "圆角值",
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "title": "图片圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "titleNav": "导航内容",
+      "navStyleConfig": {
+        "tabList": [
+          {
+            "name": "图片+文字"
+          },
+          {
+            "name": "文字"
+          },
+          {
+            "name": "图片"
+          }
+        ],
+        "tabVal": 0,
+        "title": "导航样式"
+      },
+      "titleGoods": "商品设置",
+      "scoreColor": {
+        "default": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "color": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "name": "scoreColor",
+        "title": "评分颜色"
+      },
+      "bgColor2": {
+        "default": [
+          {
+            "item": "rgba(255,255,255,0.8)"
+          }
+        ],
+        "color": [
+          {
+            "item": "rgba(255,255,255,0.8)"
+          }
+        ],
+        "name": "bgColor2",
+        "title": "背景颜色"
+      },
+      "componentBgConfig": {
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#FFFFFF"
+            },
+            {
+              "item": "#FFFFFF"
+            }
+          ],
+          "color": [
+            {
+              "item": "#FFFFFF"
+            },
+            {
+              "item": "#FFFFFF"
+            }
+          ],
+          "title": "背景颜色"
+        },
+        "tabList": [
+          {
+            "name": "颜色"
+          },
+          {
+            "name": "图片"
+          }
+        ],
+        "tabVal": 0,
+        "colorDirection": {
+          "tabList": [
+            {
+              "name": "横向"
+            },
+            {
+              "name": "纵向"
+            },
+            {
+              "name": "左斜"
+            },
+            {
+              "name": "右斜"
+            }
+          ],
+          "tabVal": 0,
+          "title": "渐变方向"
+        },
+        "title": "背景设置",
+        "imageConfig": {
+          "name": "上传图片",
+          "header": "背景图片",
+          "title": "",
+          "type": "code",
+          "url": "",
+          "info": "建议尺寸：750px * 400px"
+        }
+      },
+      "richText": {
+        "val": ""
+      },
+      "isHide": false,
+      "effectConfig": {
+        "tabList": [
+          {
+            "name": "系统默认"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 1,
+        "title": "展示效果"
+      },
+      "titleCart": "购物车按钮",
+      "titleRight": "颜色设置",
+      "goodsNameColor": {
+        "default": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "color": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "name": "goodsNameColor",
+        "title": "商品名称"
+      },
+      "name": "pageFoot",
+      "navConfig": {
+        "tabList": [
+          {
+            "name": "底部固定"
+          },
+          {
+            "name": "底部悬浮"
+          }
+        ],
+        "tabVal": 0,
+        "title": "导航类型"
+      },
+      "numberConfig": {
+        "val": 3,
+        "min": 1,
+        "title": "商品数量"
+      },
+      "productList": {
+        "title": "商品列表",
+        "list": []
+      },
+      "status": {
+        "name": "status",
+        "title": "是否自定义",
+        "status": false
+      },
+      "desc": "秒杀介绍",
+      "bntBgColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          },
+          {
+            "item": "#FF7931"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          },
+          {
+            "item": "#FF7931"
+          }
+        ],
+        "name": "bntBgColor",
+        "title": "按钮颜色"
+      },
+      "cname": "底部导航",
+      "prConfig": {
+        "val": 10,
+        "min": 0,
+        "title": "左右边距"
+      },
+      "zIndexConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "组件上浮"
+      },
+      "titleLeft": "展示设置",
+      "bgColor": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "name": "bgColor",
+        "title": "背景颜色"
+      },
+      "bottomBgColor": {
+        "default": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "color": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "title": "底部背景"
+      },
+      "toneCartConfig": {
+        "tabList": [
+          {
+            "name": "跟随主题风格"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 0,
+        "title": "色调"
+      },
+      "c_common_style": {
+        "color2": "rgba(255,255,255,1)",
+        "color": "rgba(255,255,255,1)",
+        "lr": 0,
+        "type": 0
+      },
+      "goodsLabel": {
+        "activeValue": [],
+        "title": "商品标签",
+        "list": []
+      },
+      "classList": {
+        "title": "商品分类",
+        "classVal": []
+      },
+      "bntConfig": {
+        "tabList": [
+          {
+            "name": "进入商品详情页"
+          },
+          {
+            "name": "商品加购"
+          }
+        ],
+        "tabVal": 1,
+        "title": "按钮效果"
+      },
+      "goodsPriceColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "name": "goodsPriceColor",
+        "title": "商品价格"
+      },
+      "menuList": [
+        {
+          "name": "首页",
+          "link": "/pages/index/index",
+          "imgList": [
+            "/local/web-mall/theme/nova-tab-home-on.png",
+            "/local/web-mall/theme/nova-tab-home-off.png"
+          ]
+        },
+        {
+          "name": "分类",
+          "link": "/pages/goods_cate/goods_cate",
+          "imgList": [
+            "/local/web-mall/theme/nova-tab-category-on.png",
+            "/local/web-mall/theme/nova-tab-category-off.png"
+          ]
+        },
+        {
+          "name": "购物车",
+          "link": "/pages/order_addcart/order_addcart",
+          "imgList": [
+            "/local/web-mall/theme/nova-tab-cart-on.png",
+            "/local/web-mall/theme/nova-tab-cart-off.png"
+          ]
+        },
+        {
+          "name": "我的",
+          "link": "/pages/user/index",
+          "imgList": [
+            "/local/web-mall/theme/nova-tab-mine-on.png",
+            "/local/web-mall/theme/nova-tab-mine-off.png"
+          ]
+        }
+      ],
+      "checkboxInfo": {
+        "name": "checkboxInfo",
+        "title": "展示信息",
+        "type": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "list": [
+          {
+            "name": "商品名称",
+            "id": 0
+          },
+          {
+            "name": "商品标签",
+            "id": 1
+          },
+          {
+            "name": "商品价格",
+            "id": 2
+          },
+          {
+            "name": "商品销量",
+            "id": 3
+          },
+          {
+            "name": "商品评分",
+            "id": 4
+          },
+          {
+            "name": "会员价格",
+            "id": 5
+          }
+        ]
+      },
+      "marginConfig": {
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 10
+          }
+        ],
+        "isAll": false,
+        "title": "外边距"
+      },
+      "moduleColor": {
+        "default": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "title": "组件背景"
+      },
+      "titleContents": "显示内容",
+      "paddingConfig": {
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "isAll": false,
+        "title": "内边距"
+      },
+      "topConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "上边距"
+      },
+      "titleCurrency": "通用样式",
+      "toneConfig": {
+        "tabList": [
+          {
+            "name": "跟随主题风格"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 1,
+        "title": "色调"
+      },
+      "fillet": {
+        "valName": "圆角值",
+        "val": 30,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "title": "背景圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "bntStyleConfig": {
+        "tabVal": 0,
+        "title": "按钮样式"
+      },
+      "timestamp": 1782177517295000
+    }
+  },
+  "title": "首页",
+  "name": "模板",
+  "is_show": 1,
+  "is_bg_color": 1,
+  "is_bg_pic": 0,
+  "color_picker": "rgba(245, 245, 245, 1)",
+  "bg_tab_val": 0,
+  "bg_pic": "/local/web-mall/theme/nova-bg.png",
+  "cover_pic": ""
+}

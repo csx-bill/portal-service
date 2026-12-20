@@ -20,7 +20,11 @@ import java.lang.reflect.AnnotatedElement;
  */
 public class ClientScopeCheckPermissionHandler implements SaAnnotationHandlerInterface<SaCheckPermission> {
 
-    public static final String PLACEHOLDER = "#clientId:";
+    /**
+     * 只替换占位符本身，注解里占位符后面的冒号保留：
+     * "#clientId:file:upload" + Client-Id=web-mall → "web-mall:file:upload"，与 sys_menu.auth_code 的全量格式一致
+     */
+    public static final String PLACEHOLDER = "#clientId";
 
     @Override
     public Class<SaCheckPermission> getHandlerAnnotationClass() {

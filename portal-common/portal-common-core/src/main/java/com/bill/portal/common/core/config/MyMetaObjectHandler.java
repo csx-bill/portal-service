@@ -73,11 +73,15 @@ public class MyMetaObjectHandler implements MetaObjectHandler {
      * @return 当前用户名
      */
     private String getUserName() {
-        String accessToken = SaOAuth2Manager.getDataResolver().readAccessToken(SaHolder.getRequest());
-        // 只查不校验，无效时返回 null
-        AccessTokenModel at = SaOAuth2Util.getAccessToken(accessToken);
-        if (Objects.nonNull(at)) {
-            return (String) at.getExtraData().get(OAuth2Constants.EXTRA_DATA_USERNAME);
+        try {
+            String accessToken = SaOAuth2Manager.getDataResolver().readAccessToken(SaHolder.getRequest());
+            // 只查不校验，无效时返回 null
+            AccessTokenModel at = SaOAuth2Util.getAccessToken(accessToken);
+            if (Objects.nonNull(at)) {
+                return (String) at.getExtraData().get(OAuth2Constants.EXTRA_DATA_USERNAME);
+            }
+        } catch (RuntimeException e) {
+            // 定时任务 / 异步线程没有请求上下文，跳过登录用户填充
         }
         return null;
     }

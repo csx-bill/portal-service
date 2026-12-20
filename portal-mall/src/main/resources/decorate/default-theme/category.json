@@ -1,0 +1,41 @@
+{
+  "bg_pic": "",
+  "bg_tab_val": 0,
+  "color_picker": "#f5f5f5",
+  "is_bg_color": 1,
+  "is_bg_pic": 0,
+  "is_show": 1,
+  "name": "分类页",
+  "title": "分类",
+  "type": "category",
+  "value": {
+    "1790000000000002": {
+      "cname": "分类",
+      "id": "id1790000000000002",
+      "isHide": false,
+      "name": "categoryBody",
+      "setUp": {
+        "tabVal": 0
+      },
+      "styleConfig": {
+        "tabList": [
+          {
+            "name": "默认模板"
+          },
+          {
+            "name": "模板1"
+          },
+          {
+            "name": "模板2"
+          },
+          {
+            "name": "模板3"
+          }
+        ],
+        "tabVal": 0,
+        "title": "页面样式"
+      },
+      "timestamp": 1790000000000002
+    }
+  }
+}

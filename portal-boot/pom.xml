@@ -32,6 +32,12 @@
             <artifactId>portal-scrm</artifactId>
             <version>${project.version}</version>
         </dependency>
+
+        <dependency>
+            <groupId>com.bill.portal</groupId>
+            <artifactId>portal-mall</artifactId>
+            <version>${project.version}</version>
+        </dependency>
     </dependencies>
 
 </project>

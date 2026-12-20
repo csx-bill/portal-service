@@ -24,4 +24,8 @@ public class SysFileQuery {
     @Size(max = 100, message = "{file.name.max}")
     @Schema(description = "文件名（模糊查询）")
     private String fileName;
+
+    @Size(max = 200, message = "存储目录过长")
+    @Schema(description = "存储目录（精确匹配）")
+    private String dir;
 }

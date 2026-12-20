@@ -1,0 +1,2723 @@
+{
+  "bg_pic": "",
+  "color_picker": "#f5f5f5",
+  "is_bg_color": 0,
+  "name": "模板",
+  "type": "detail",
+  "title": "商品详情页",
+  "value": {
+    "1772524727563000": {
+      "titleConfig": {
+        "tabList": [
+          {
+            "val": 0,
+            "name": "跟随主题风格"
+          },
+          {
+            "val": 1,
+            "name": "自定义"
+          }
+        ],
+        "color": {
+          "default": [
+            {
+              "item": "#333333"
+            }
+          ],
+          "color": [
+            {
+              "item": "#333333"
+            }
+          ],
+          "title": "标题颜色"
+        },
+        "tabVal": 1,
+        "fontSize": {
+          "val": 16,
+          "min": 12,
+          "title": "字体大小"
+        },
+        "title": "标题设置"
+      },
+      "marginConfig": {
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "max": 100,
+        "isAll": false,
+        "title": "外边距"
+      },
+      "cname": "商品信息",
+      "zIndexConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "组件上浮"
+      },
+      "componentBgConfig": {
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#fff"
+            },
+            {
+              "item": "#fff"
+            }
+          ],
+          "color": [
+            {
+              "item": "#f5f5f5"
+            },
+            {
+              "item": "#f5f5f5"
+            }
+          ],
+          "title": "背景颜色"
+        },
+        "tabList": [
+          {
+            "name": "颜色"
+          },
+          {
+            "name": "图片"
+          }
+        ],
+        "tabVal": 0,
+        "colorDirection": {
+          "tabList": [
+            {
+              "name": "横向"
+            },
+            {
+              "name": "纵向"
+            },
+            {
+              "name": "左斜"
+            },
+            {
+              "name": "右斜"
+            }
+          ],
+          "tabVal": 0,
+          "title": "渐变方向"
+        },
+        "title": "背景设置",
+        "imageConfig": {
+          "name": "上传图片",
+          "header": "背景图片",
+          "title": "",
+          "type": "code",
+          "url": "",
+          "info": "建议尺寸：750px * 400px"
+        }
+      },
+      "paddingConfig": {
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "max": 100,
+        "isAll": false,
+        "title": "内边距"
+      },
+      "borderConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "title": "边框颜色"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "widthConfig": {
+          "val": 1,
+          "min": 1,
+          "title": "边框粗细"
+        },
+        "styleConfig": {
+          "tabList": [
+            {
+              "name": "实线",
+              "style": "solid"
+            },
+            {
+              "name": "虚线",
+              "style": "dashed"
+            },
+            {
+              "name": "点状",
+              "style": "dotted"
+            }
+          ],
+          "tabVal": 0,
+          "title": "边框样式"
+        },
+        "tabVal": 0,
+        "title": "边框设置"
+      },
+      "shadowConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "color": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "title": "阴影颜色"
+        },
+        "spreadConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "扩展半径"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "blurConfig": {
+          "val": 10,
+          "min": 0,
+          "title": "模糊半径"
+        },
+        "tabVal": 0,
+        "xConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "X轴偏移"
+        },
+        "title": "阴影设置",
+        "yConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "Y轴偏移"
+        }
+      },
+      "priceSettings": {
+        "colorTone": {
+          "tabList": [
+            {
+              "val": 0,
+              "name": "跟随主题风格"
+            },
+            {
+              "val": 1,
+              "name": "自定义"
+            }
+          ],
+          "tabVal": 0,
+          "title": "色调"
+        },
+        "sellingPriceColor": {
+          "default": [
+            {
+              "item": "#333333"
+            }
+          ],
+          "color": [
+            {
+              "item": "#333333"
+            }
+          ],
+          "name": "sellingPriceColor",
+          "title": "售价颜色"
+        },
+        "finalPriceColor": {
+          "default": [
+            {
+              "item": "#E93323"
+            }
+          ],
+          "color": [
+            {
+              "item": "#E93323"
+            }
+          ],
+          "name": "finalPriceColor",
+          "title": "到手价颜色"
+        },
+        "title": "价格设置",
+        "priceFontSize": {
+          "val": 24,
+          "min": 12,
+          "max": 50,
+          "title": "价格字号"
+        }
+      },
+      "dataSettings": {
+        "salesColor": {
+          "default": [
+            {
+              "item": "#999999"
+            }
+          ],
+          "color": [
+            {
+              "item": "#999999"
+            }
+          ],
+          "name": "salesColor",
+          "title": "销量颜色"
+        },
+        "originalPriceColor": {
+          "default": [
+            {
+              "item": "#999999"
+            }
+          ],
+          "color": [
+            {
+              "item": "#999999"
+            }
+          ],
+          "name": "originalPriceColor",
+          "title": "原价颜色"
+        },
+        "stockColor": {
+          "default": [
+            {
+              "item": "#999999"
+            }
+          ],
+          "color": [
+            {
+              "item": "#999999"
+            }
+          ],
+          "name": "stockColor",
+          "title": "库存颜色"
+        },
+        "title": "数据设置"
+      },
+      "bottomBgColor": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "title": "底部背景"
+      },
+      "sortList": {
+        "title": "信息设置",
+        "list": [
+          {
+            "name": "price",
+            "cname": "商品价格",
+            "show": true,
+            "checkList": [
+              0,
+              1,
+              2
+            ],
+            "type": "radio",
+            "checkBoxList": [
+              {
+                "name": "售价",
+                "value": 0
+              },
+              {
+                "name": "划线价",
+                "value": 1
+              },
+              {
+                "name": "会员价",
+                "value": 2
+              }
+            ]
+          },
+          {
+            "name": "name",
+            "cname": "商品名称",
+            "show": true,
+            "type": "radio"
+          },
+          {
+            "name": "data",
+            "cname": "商品数据",
+            "show": true,
+            "checkList": [
+              0,
+              1,
+              2
+            ],
+            "type": "radio",
+            "checkBoxList": [
+              {
+                "name": "原价",
+                "value": 0
+              },
+              {
+                "name": "库存",
+                "value": 1
+              },
+              {
+                "name": "销量",
+                "value": 2
+              }
+            ]
+          },
+          {
+            "name": "tags",
+            "cname": "商品标签",
+            "show": true,
+            "type": "radio"
+          }
+        ],
+        "tips": "鼠标拖拽板块可调整信息展示顺序"
+      },
+      "titleCurrency": "通用样式",
+      "specSettings": {
+        "selectedBorderColor": {
+          "default": [
+            {
+              "item": "#E93323"
+            }
+          ],
+          "color": [
+            {
+              "item": "#E93323"
+            }
+          ],
+          "name": "selectedBorderColor",
+          "title": "选中边框"
+        },
+        "selectedTextColor": {
+          "default": [
+            {
+              "item": "#E93323"
+            }
+          ],
+          "color": [
+            {
+              "item": "#E93323"
+            }
+          ],
+          "name": "selectedTextColor",
+          "title": "选中文字"
+        },
+        "colorTone": {
+          "tabList": [
+            {
+              "val": 0,
+              "name": "跟随主题风格"
+            },
+            {
+              "val": 1,
+              "name": "自定义"
+            }
+          ],
+          "tabVal": 0,
+          "title": "色调"
+        },
+        "title": "规格设置",
+        "textColor": {
+          "default": [
+            {
+              "item": "#666"
+            }
+          ],
+          "color": [
+            {
+              "item": "#666"
+            }
+          ],
+          "name": "textColor",
+          "title": "按钮颜色"
+        },
+        "selectedBgColor": {
+          "default": [
+            {
+              "item": "#FDEBEB"
+            }
+          ],
+          "color": [
+            {
+              "item": "#FDEBEB"
+            }
+          ],
+          "name": "selectedBgColor",
+          "title": "选中背景"
+        },
+        "unselectedTextColor": {
+          "default": [
+            {
+              "item": "#333333"
+            }
+          ],
+          "color": [
+            {
+              "item": "#333333"
+            }
+          ],
+          "name": "unselectedTextColor",
+          "title": "未选中文字"
+        }
+      },
+      "name": "productInfo",
+      "specStyle": {
+        "tabList": [
+          {
+            "name": "样式一"
+          },
+          {
+            "name": "样式二"
+          },
+          {
+            "name": "样式三"
+          },
+          {
+            "name": "样式四"
+          }
+        ],
+        "tabVal": 0,
+        "title": "规格样式"
+      },
+      "setUp": {
+        "tabVal": 0
+      },
+      "indicatorConfig": {
+        "tabList": [
+          {
+            "name": "线段样式"
+          },
+          {
+            "name": "点线样式"
+          },
+          {
+            "name": "数字样式"
+          }
+        ],
+        "positionList": [
+          {
+            "name": "左对齐"
+          },
+          {
+            "name": "居中对齐"
+          },
+          {
+            "name": "右对齐"
+          }
+        ],
+        "defaultColor": {
+          "default": [
+            {
+              "item": "#CCCCCC"
+            }
+          ],
+          "color": [
+            {
+              "item": "#CCCCCC"
+            }
+          ],
+          "name": "defaultColor",
+          "title": "默认样式"
+        },
+        "positionVal": 1,
+        "tabVal": 1,
+        "title": "指示器设置",
+        "selectColor": {
+          "default": [
+            {
+              "item": "#E93323"
+            }
+          ],
+          "color": [
+            {
+              "item": "#E93323"
+            }
+          ],
+          "name": "selectColor",
+          "title": "选中样式"
+        }
+      },
+      "fillet": {
+        "valName": "圆角值",
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "title": "背景圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "id": "id1772501249146000",
+      "desc": "商品信息组件",
+      "timestamp": 1772524727563000,
+      "isHide": false
+    },
+    "1772524727563003": {
+      "cname": "商品评价",
+      "zIndexConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "组件上浮"
+      },
+      "headTitle": "头部设置",
+      "layoutConfig": {
+        "tabList": [
+          {
+            "name": "单列展示"
+          },
+          {
+            "name": "左右滑动"
+          }
+        ],
+        "tabVal": 0,
+        "title": "选择风格"
+      },
+      "mbConfig": {
+        "val": 10,
+        "min": 0,
+        "title": "页面间距"
+      },
+      "borderConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "title": "边框颜色"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "widthConfig": {
+          "val": 1,
+          "min": 1,
+          "title": "边框粗细"
+        },
+        "styleConfig": {
+          "tabList": [
+            {
+              "name": "实线",
+              "style": "solid"
+            },
+            {
+              "name": "虚线",
+              "style": "dashed"
+            },
+            {
+              "name": "点状",
+              "style": "dotted"
+            }
+          ],
+          "tabVal": 0,
+          "title": "边框样式"
+        },
+        "tabVal": 0,
+        "title": "边框设置"
+      },
+      "shadowConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "color": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "title": "阴影颜色"
+        },
+        "spreadConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "扩展半径"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "blurConfig": {
+          "val": 10,
+          "min": 0,
+          "title": "模糊半径"
+        },
+        "tabVal": 0,
+        "xConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "X轴偏移"
+        },
+        "title": "阴影设置",
+        "yConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "Y轴偏移"
+        }
+      },
+      "numConfig": {
+        "val": 2,
+        "min": 1,
+        "max": 10,
+        "title": "评价数量"
+      },
+      "titleColor": {
+        "default": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "color": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "title": "标题文字"
+      },
+      "countColor": {
+        "default": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "color": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "title": "评价数量"
+      },
+      "checkBoxConfig": {
+        "title": "展示信息",
+        "type": [
+          0,
+          1
+        ],
+        "list": [
+          {
+            "name": "评价数",
+            "id": 0
+          },
+          {
+            "name": "好评率",
+            "id": 1
+          }
+        ]
+      },
+      "bottomBgColor": {
+        "default": [
+          {
+            "item": "#F5F5F5"
+          }
+        ],
+        "color": [
+          {
+            "item": "#F5F5F5"
+          }
+        ],
+        "title": "底部背景"
+      },
+      "setUp": {
+        "tabVal": 1
+      },
+      "id": "id1772524727563000",
+      "starColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "title": "星级"
+      },
+      "timestamp": 1772524727563003,
+      "marginConfig": {
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          }
+        ],
+        "max": 100,
+        "isAll": true,
+        "title": "外边距"
+      },
+      "componentBgConfig": {
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#fff"
+            },
+            {
+              "item": "#fff"
+            }
+          ],
+          "color": [
+            {
+              "item": "#fff"
+            },
+            {
+              "item": "#fff"
+            }
+          ],
+          "title": "背景颜色"
+        },
+        "tabList": [
+          {
+            "name": "颜色"
+          },
+          {
+            "name": "图片"
+          }
+        ],
+        "tabVal": 0,
+        "colorDirection": {
+          "tabList": [
+            {
+              "name": "横向"
+            },
+            {
+              "name": "纵向"
+            },
+            {
+              "name": "左斜"
+            },
+            {
+              "name": "右斜"
+            }
+          ],
+          "tabVal": 0,
+          "title": "渐变方向"
+        },
+        "title": "背景设置",
+        "imageConfig": {
+          "name": "上传图片",
+          "header": "背景图片",
+          "title": "",
+          "type": "code",
+          "url": "",
+          "info": "建议尺寸：750px * 400px"
+        }
+      },
+      "isHide": false,
+      "listTitle": "评价列表",
+      "reviewStyleTitle": "评价样式",
+      "paddingConfig": {
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          }
+        ],
+        "max": 100,
+        "isAll": false,
+        "title": "内边距"
+      },
+      "generalStyleTitle": "通用样式",
+      "name": "reviews",
+      "rateColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "title": "好评百分比"
+      },
+      "toneConfig": {
+        "tabList": [
+          {
+            "name": "跟随主题风格"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 0,
+        "title": "色调"
+      },
+      "fillet": {
+        "valName": "圆角值",
+        "val": 8,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "title": "背景圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      }
+    },
+    "1772524751463000": {
+      "menuPcFillet": {
+        "valName": "圆角值",
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "title": "圆角设置",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "cartButton": {
+        "tabList": [
+          {
+            "name": "显示"
+          },
+          {
+            "name": "隐藏"
+          }
+        ],
+        "tabVal": 0,
+        "title": "购物车按钮"
+      },
+      "cartColor": {
+        "default": [
+          {
+            "item": "#FAAD14"
+          },
+          {
+            "item": "#FAAD14"
+          }
+        ],
+        "color": [
+          {
+            "item": "#FAAD14"
+          },
+          {
+            "item": "#FAAD14"
+          }
+        ],
+        "title": "购物车按钮"
+      },
+      "cname": "底部菜单",
+      "zIndexConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "组件上浮"
+      },
+      "iconRotate": {
+        "val": 0,
+        "min": 0,
+        "max": 360,
+        "title": "旋转角度"
+      },
+      "borderConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "title": "边框颜色"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "widthConfig": {
+          "val": 1,
+          "min": 1,
+          "title": "边框粗细"
+        },
+        "styleConfig": {
+          "tabList": [
+            {
+              "name": "实线",
+              "style": "solid"
+            },
+            {
+              "name": "虚线",
+              "style": "dashed"
+            },
+            {
+              "name": "点状",
+              "style": "dotted"
+            }
+          ],
+          "tabVal": 0,
+          "title": "边框样式"
+        },
+        "tabVal": 0,
+        "title": "边框设置"
+      },
+      "entryConfig": {
+        "tabList": [
+          {
+            "name": "默认"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 0,
+        "title": "入口内容"
+      },
+      "shadowConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "color": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "title": "阴影颜色"
+        },
+        "spreadConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "扩展半径"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "blurConfig": {
+          "val": 10,
+          "min": 0,
+          "title": "模糊半径"
+        },
+        "tabVal": 0,
+        "xConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "X轴偏移"
+        },
+        "title": "阴影设置",
+        "yConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "Y轴偏移"
+        }
+      },
+      "bottomBgColor": {
+        "default": [
+          {
+            "item": "#F5F5F5"
+          }
+        ],
+        "color": [
+          {
+            "item": "#F5F5F5"
+          }
+        ],
+        "title": "底部背景"
+      },
+      "setUp": {
+        "tabVal": 0
+      },
+      "iconSize": {
+        "val": 20,
+        "min": 10,
+        "max": 50,
+        "title": "图标大小"
+      },
+      "c_common_style": {
+        "color2": [
+          {
+            "item": "#F5F5F5"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "lr": 0,
+        "type": 0
+      },
+      "styleTitle": "样式设置",
+      "padding": {
+        "val": 0,
+        "min": 0,
+        "max": 50,
+        "title": "内边距"
+      },
+      "menuConfig": {
+        "listStyle": 0,
+        "bnt": "添加",
+        "title": "最多可添加1张图片，建议宽度90 * 90px",
+        "type": 1,
+        "list": [
+          {
+            "img": "",
+            "show": true,
+            "icon": "",
+            "type": 0,
+            "info": [
+              {
+                "max": 4,
+                "title": "标题",
+                "value": "标题",
+                "tips": "选填，不超过4个字"
+              },
+              {
+                "max": 100,
+                "title": "链接",
+                "value": "",
+                "tips": "请输入链接"
+              }
+            ]
+          }
+        ],
+        "maxList": 100
+      },
+      "marginConfig": {
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "isAll": false,
+        "title": "外边距"
+      },
+      "showContent": {
+        "name": "showContent",
+        "title": "显示内容",
+        "type": [
+          3,
+          1,
+          2
+        ],
+        "list": [
+          {
+            "name": "首页",
+            "icon": "icon-shouye6",
+            "id": 3
+          },
+          {
+            "name": "收藏",
+            "icon": "icon-shoucang4",
+            "id": 1
+          },
+          {
+            "name": "购物车",
+            "icon": "icon-gouwuche",
+            "id": 2
+          },
+          {
+            "name": "客服",
+            "icon": "icon-kefu",
+            "id": 0
+          },
+          {
+            "name": "分享",
+            "icon": "icon-fenxiang4",
+            "id": 4
+          }
+        ]
+      },
+      "moduleColor": {
+        "default": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          },
+          {
+            "item": "#fff"
+          }
+        ],
+        "title": "组件背景"
+      },
+      "componentBgConfig": {
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#fff"
+            },
+            {
+              "item": "#fff"
+            }
+          ],
+          "color": [
+            {
+              "item": "#fff"
+            },
+            {
+              "item": "#fff"
+            }
+          ],
+          "title": "背景颜色"
+        },
+        "tabList": [
+          {
+            "name": "颜色"
+          },
+          {
+            "name": "图片"
+          }
+        ],
+        "tabVal": 0,
+        "colorDirection": {
+          "tabList": [
+            {
+              "name": "横向"
+            },
+            {
+              "name": "纵向"
+            },
+            {
+              "name": "左斜"
+            },
+            {
+              "name": "右斜"
+            }
+          ],
+          "tabVal": 0,
+          "title": "渐变方向"
+        },
+        "title": "背景设置",
+        "imageConfig": {
+          "name": "上传图片",
+          "header": "背景图片",
+          "title": "",
+          "type": "code",
+          "url": "",
+          "info": "建议尺寸：750px * 400px"
+        }
+      },
+      "buttonStyleTitle": "按钮设置",
+      "isHide": false,
+      "contentConfigTitle": "内容设置",
+      "paddingConfig": {
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "isAll": false,
+        "title": "内边距"
+      },
+      "generalStyleTitle": "通用样式",
+      "buyColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          },
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          },
+          {
+            "item": "#E93323"
+          }
+        ],
+        "title": "购买按钮"
+      },
+      "name": "bottomMenu",
+      "iconColor": {
+        "default": [
+          {
+            "item": "#333"
+          }
+        ],
+        "color": [
+          {
+            "item": "#333"
+          }
+        ],
+        "title": "图标颜色"
+      },
+      "toneConfig": {
+        "tabList": [
+          {
+            "name": "跟随主题风格"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 0,
+        "title": "按钮色调"
+      },
+      "fillet": {
+        "valName": "圆角值",
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "title": "背景圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "id": "id0"
+    },
+    "1772524727563002": {
+      "openService": "开启服务",
+      "activityColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "title": "活动内容"
+      },
+      "marginConfig": {
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          }
+        ],
+        "max": 100,
+        "isAll": true,
+        "title": "外边距"
+      },
+      "cname": "商品服务",
+      "zIndexConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "组件上浮"
+      },
+      "componentBgConfig": {
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#fff"
+            },
+            {
+              "item": "#fff"
+            }
+          ],
+          "color": [
+            {
+              "item": "#fff"
+            },
+            {
+              "item": "#fff"
+            }
+          ],
+          "title": "背景颜色"
+        },
+        "tabList": [
+          {
+            "name": "颜色"
+          },
+          {
+            "name": "图片"
+          }
+        ],
+        "tabVal": 0,
+        "colorDirection": {
+          "tabList": [
+            {
+              "name": "横向"
+            },
+            {
+              "name": "纵向"
+            },
+            {
+              "name": "左斜"
+            },
+            {
+              "name": "右斜"
+            }
+          ],
+          "tabVal": 0,
+          "title": "渐变方向"
+        },
+        "title": "组件背景",
+        "imageConfig": {
+          "name": "上传图片",
+          "header": "背景图片",
+          "title": "",
+          "type": "code",
+          "url": "",
+          "info": "建议尺寸：750px * 400px"
+        }
+      },
+      "contentColor": {
+        "default": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "color": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "title": "内容文字"
+      },
+      "isHide": false,
+      "activityBgColor": {
+        "default": [
+          {
+            "item": "#FDEBE9"
+          }
+        ],
+        "color": [
+          {
+            "item": "#FDEBE9"
+          }
+        ],
+        "title": "活动背景"
+      },
+      "paddingConfig": {
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "max": 100,
+        "isAll": false,
+        "title": "内边距"
+      },
+      "borderConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "title": "边框颜色"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "widthConfig": {
+          "val": 1,
+          "min": 1,
+          "title": "边框粗细"
+        },
+        "styleConfig": {
+          "tabList": [
+            {
+              "name": "实线",
+              "style": "solid"
+            },
+            {
+              "name": "虚线",
+              "style": "dashed"
+            },
+            {
+              "name": "点状",
+              "style": "dotted"
+            }
+          ],
+          "tabVal": 0,
+          "title": "边框样式"
+        },
+        "tabVal": 0,
+        "title": "边框设置"
+      },
+      "generalStyleTitle": "通用样式",
+      "shadowConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "color": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "title": "阴影颜色"
+        },
+        "spreadConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "扩展半径"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "blurConfig": {
+          "val": 10,
+          "min": 0,
+          "title": "模糊半径"
+        },
+        "tabVal": 0,
+        "xConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "X轴偏移"
+        },
+        "title": "阴影设置",
+        "yConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "Y轴偏移"
+        }
+      },
+      "titleColor": {
+        "default": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "color": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "title": "标题文字"
+      },
+      "checkBoxConfig": {
+        "title": "展示信息",
+        "type": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "list": [
+          {
+            "name": "活动",
+            "id": 0
+          },
+          {
+            "name": "选择",
+            "id": 1
+          },
+          {
+            "name": "参数",
+            "id": 2
+          },
+          {
+            "name": "服务",
+            "id": 3
+          }
+        ]
+      },
+      "bottomBgColor": {
+        "default": [
+          {
+            "item": "#F5F5F5"
+          }
+        ],
+        "color": [
+          {
+            "item": "#F5F5F5"
+          }
+        ],
+        "title": "底部背景"
+      },
+      "name": "productService",
+      "setUp": {
+        "tabVal": 1
+      },
+      "toneConfig": {
+        "tabList": [
+          {
+            "name": "跟随主题风格"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 0,
+        "title": "色调"
+      },
+      "fillet": {
+        "valName": "圆角值",
+        "val": 8,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "title": "背景圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "id": "id1772501249146002",
+      "serviceStyleTitle": "服务样式",
+      "timestamp": 1772524727563002
+    },
+    "1772524727563005": {
+      "textPosition": {
+        "val": "center",
+        "title": "对齐方式"
+      },
+      "marginConfig": {
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          }
+        ],
+        "max": 100,
+        "isAll": true,
+        "title": "外边距"
+      },
+      "cname": "产品介绍",
+      "zIndexConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "层级"
+      },
+      "contentTitle": "内容设置",
+      "moduleColor": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "name": "moduleColor",
+        "title": "背景颜色"
+      },
+      "componentBgConfig": {
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#fff"
+            }
+          ],
+          "color": [
+            {
+              "item": "#fff"
+            }
+          ],
+          "title": "颜色设置"
+        },
+        "tabVal": 0,
+        "title": "组件背景",
+        "imageConfig": {
+          "title": "图片设置",
+          "url": ""
+        }
+      },
+      "textColor": {
+        "default": [
+          {
+            "item": "#333"
+          }
+        ],
+        "color": [
+          {
+            "item": "#333"
+          }
+        ],
+        "title": "文字颜色"
+      },
+      "isShow": {
+        "tabList": [
+          {
+            "name": "显示"
+          },
+          {
+            "name": "隐藏"
+          }
+        ],
+        "tabVal": 0,
+        "title": "显示标题"
+      },
+      "paddingConfig": {
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          }
+        ],
+        "max": 100,
+        "isAll": false,
+        "title": "内边距"
+      },
+      "borderConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "title": "边框颜色"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "widthConfig": {
+          "val": 1,
+          "min": 1,
+          "title": "边框粗细"
+        },
+        "styleConfig": {
+          "tabList": [
+            {
+              "name": "实线",
+              "style": "solid"
+            },
+            {
+              "name": "虚线",
+              "style": "dashed"
+            },
+            {
+              "name": "点状",
+              "style": "dotted"
+            }
+          ],
+          "tabVal": 0,
+          "title": "边框样式"
+        },
+        "tabVal": 0,
+        "title": "边框设置"
+      },
+      "shadowConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "color": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "title": "阴影颜色"
+        },
+        "spreadConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "扩展半径"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "blurConfig": {
+          "val": 10,
+          "min": 0,
+          "title": "模糊半径"
+        },
+        "tabVal": 0,
+        "xConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "X轴偏移"
+        },
+        "title": "阴影设置",
+        "yConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "Y轴偏移"
+        }
+      },
+      "borderRadius": "0",
+      "bottomBgColor": {
+        "default": [
+          {
+            "item": "#fff"
+          }
+        ],
+        "color": [
+          {
+            "item": "#f5f5f5"
+          }
+        ],
+        "name": "bottomBgColor",
+        "title": "底部背景"
+      },
+      "titleCurrency": "通用样式",
+      "name": "productDesc",
+      "setUp": {
+        "tabVal": 1
+      },
+      "titleStyle": "标题样式",
+      "fontSize": {
+        "val": 16,
+        "min": 12,
+        "max": 40,
+        "title": "字体大小"
+      },
+      "fillet": {
+        "valName": "圆角值",
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 10
+          }
+        ],
+        "title": "背景圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "id": "id1772501249146004",
+      "timestamp": 1772524727563005,
+      "isHide": false
+    },
+    "1772524727563006": {
+      "typeConfig": {
+        "activeValue": 1,
+        "title": "选择方式",
+        "list": [
+          {
+            "activeValue": 1,
+            "title": "指定商品"
+          },
+          {
+            "activeValue": 3,
+            "title": "指定分类"
+          },
+          {
+            "activeValue": 4,
+            "title": "商品标签"
+          }
+        ]
+      },
+      "headerText": {
+        "title": "标题文字",
+        "value": "优品推荐"
+      },
+      "styleConfig": {
+        "tabList": [
+          {
+            "name": "单列展示"
+          },
+          {
+            "name": "两列纵向"
+          },
+          {
+            "name": "三列展示"
+          },
+          {
+            "name": "左右滑动"
+          }
+        ],
+        "tabVal": 0,
+        "title": "列表样式"
+      },
+      "goodsList": {
+        "max": 20,
+        "list": []
+      },
+      "goodsSort": {
+        "tabList": [
+          {
+            "name": "综合"
+          },
+          {
+            "name": "销量"
+          },
+          {
+            "name": "价格"
+          }
+        ],
+        "tabVal": 1,
+        "title": "商品排序"
+      },
+      "bottomConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "下边距"
+      },
+      "cartConfig": {
+        "tabList": [
+          {
+            "name": "显示"
+          },
+          {
+            "name": "隐藏"
+          }
+        ],
+        "tabVal": 0,
+        "title": "购物车按钮"
+      },
+      "headerStyleTitle": "头部样式",
+      "mbConfig": {
+        "val": 10,
+        "min": 0,
+        "title": "内容间距"
+      },
+      "headerAlign": {
+        "tabList": [
+          {
+            "name": "左对齐",
+            "style": "left"
+          },
+          {
+            "name": "居中对齐",
+            "style": "center"
+          },
+          {
+            "name": "右对齐",
+            "style": "right"
+          }
+        ],
+        "tabVal": 1,
+        "title": "标题位置"
+      },
+      "borderConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#e5e5e5"
+            }
+          ],
+          "title": "边框颜色"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "widthConfig": {
+          "val": 1,
+          "min": 1,
+          "title": "边框粗细"
+        },
+        "styleConfig": {
+          "tabList": [
+            {
+              "name": "实线",
+              "style": "solid"
+            },
+            {
+              "name": "虚线",
+              "style": "dashed"
+            },
+            {
+              "name": "点状",
+              "style": "dotted"
+            }
+          ],
+          "tabVal": 0,
+          "title": "边框样式"
+        },
+        "tabVal": 0,
+        "title": "边框设置"
+      },
+      "shadowConfig": {
+        "val": 0,
+        "colorConfig": {
+          "default": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "color": [
+            {
+              "item": "rgba(0,0,0,0.1)"
+            }
+          ],
+          "title": "阴影颜色"
+        },
+        "spreadConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "扩展半径"
+        },
+        "tabList": [
+          {
+            "name": "隐藏"
+          },
+          {
+            "name": "显示"
+          }
+        ],
+        "blurConfig": {
+          "val": 10,
+          "min": 0,
+          "title": "模糊半径"
+        },
+        "tabVal": 0,
+        "xConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "X轴偏移"
+        },
+        "title": "阴影设置",
+        "yConfig": {
+          "val": 0,
+          "min": -50,
+          "title": "Y轴偏移"
+        }
+      },
+      "headerFontSize": {
+        "val": 16,
+        "min": 12,
+        "max": 30,
+        "title": "标题字号"
+      },
+      "soldNumColor": {
+        "default": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "color": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "title": "已售数量"
+      },
+      "setUp": {
+        "tabVal": 0
+      },
+      "id": "id1772501249146005",
+      "goodsName": {
+        "tabList": [
+          {
+            "name": "加粗",
+            "style": "bold"
+          },
+          {
+            "name": "正常",
+            "style": "normal"
+          }
+        ],
+        "tabVal": 0,
+        "title": "商品名称"
+      },
+      "filletImg": {
+        "val": 8,
+        "valList": [
+          {
+            "val": 8
+          },
+          {
+            "val": 8
+          },
+          {
+            "val": 8
+          },
+          {
+            "val": 8
+          }
+        ],
+        "title": "圆角值",
+        "type": 0
+      },
+      "titleGoods": "商品设置",
+      "headerTextConfig": {
+        "tabList": [
+          {
+            "name": "加粗",
+            "style": "bold"
+          },
+          {
+            "name": "正常",
+            "style": "normal"
+          },
+          {
+            "name": "倾斜",
+            "style": "italic"
+          }
+        ],
+        "tabVal": 1,
+        "title": "标题文字"
+      },
+      "scoreColor": {
+        "default": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "color": [
+          {
+            "item": "#999999"
+          }
+        ],
+        "title": "评分"
+      },
+      "componentBgConfig": {
+        "colorConfig": {
+          "default": [
+            {
+              "item": "#F5F5F5"
+            }
+          ],
+          "color": [
+            {
+              "item": "#F5F5F5"
+            }
+          ],
+          "title": "背景颜色"
+        },
+        "tabList": [
+          {
+            "name": "颜色"
+          },
+          {
+            "name": "图片"
+          }
+        ],
+        "tabVal": 0,
+        "colorDirection": {
+          "tabList": [
+            {
+              "name": "横向"
+            },
+            {
+              "name": "纵向"
+            },
+            {
+              "name": "左斜"
+            },
+            {
+              "name": "右斜"
+            }
+          ],
+          "tabVal": 0,
+          "title": "渐变方向"
+        },
+        "title": "背景设置",
+        "imageConfig": {
+          "name": "上传图片",
+          "header": "背景图片",
+          "title": "",
+          "type": "code",
+          "url": "",
+          "info": "建议尺寸：750px * 400px"
+        }
+      },
+      "isHide": false,
+      "titleRight": "列表样式",
+      "goodsNameColor": {
+        "default": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "color": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "title": "商品名称"
+      },
+      "name": "goodRecommend",
+      "numberConfig": {
+        "val": 3,
+        "min": 1,
+        "title": "商品数量"
+      },
+      "headerType": {
+        "tabList": [
+          {
+            "name": "文字"
+          },
+          {
+            "name": "图片"
+          }
+        ],
+        "tabVal": 0,
+        "title": "标题类型"
+      },
+      "productList": {
+        "list": []
+      },
+      "headerTitle": "头部设置",
+      "headerImg": {
+        "delType": 1,
+        "name": "上传图片",
+        "type": "code",
+        "url": ""
+      },
+      "bntBgColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          },
+          {
+            "item": "#FF7931"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          },
+          {
+            "item": "#FF7931"
+          }
+        ],
+        "title": "按钮颜色"
+      },
+      "cname": "优品推荐",
+      "zIndexConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "组件上浮"
+      },
+      "prConfig": {
+        "val": 10,
+        "min": 0,
+        "title": "左右边距"
+      },
+      "headerColor": {
+        "default": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "color": [
+          {
+            "item": "#333333"
+          }
+        ],
+        "title": "标题颜色"
+      },
+      "cartStyleTitle": "购物车按钮",
+      "bottomBgColor": {
+        "default": [
+          {
+            "item": "#F5F5F5"
+          }
+        ],
+        "color": [
+          {
+            "item": "#F5F5F5"
+          }
+        ],
+        "title": "底部背景"
+      },
+      "toneCartConfig": {
+        "tabList": [
+          {
+            "name": "跟随主题风格"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 0,
+        "title": "色调"
+      },
+      "c_common_style": {
+        "color2": {
+          "val": "",
+          "name": "lineColor",
+          "title": "线条颜色"
+        },
+        "color": {
+          "val": "",
+          "name": "bgColor",
+          "title": "背景颜色"
+        },
+        "lr": {
+          "val": 0,
+          "min": 0,
+          "max": 100,
+          "title": "左右边距"
+        },
+        "type": 0
+      },
+      "classList": {
+        "title": "商品分类",
+        "classVal": []
+      },
+      "timestamp": 1772524727563006,
+      "bntConfig": {
+        "tabList": [
+          {
+            "name": "进入商品详情页"
+          },
+          {
+            "name": "加入购物车"
+          }
+        ],
+        "tabVal": 1,
+        "title": "按钮效果"
+      },
+      "goodsPriceColor": {
+        "default": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "color": [
+          {
+            "item": "#E93323"
+          }
+        ],
+        "title": "商品价格"
+      },
+      "checkboxInfo": {
+        "name": "checkboxInfo",
+        "title": "展示信息",
+        "type": [
+          0,
+          2,
+          5
+        ],
+        "list": [
+          {
+            "name": "商品名称",
+            "id": 0
+          },
+          {
+            "name": "商品价格",
+            "id": 2
+          },
+          {
+            "name": "会员价格",
+            "id": 5
+          }
+        ]
+      },
+      "marginConfig": {
+        "val": 0,
+        "min": 0,
+        "valList": [
+          {
+            "val": 10
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "max": 100,
+        "isAll": false,
+        "title": "外边距"
+      },
+      "paddingConfig": {
+        "val": 10,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 10
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 10
+          }
+        ],
+        "max": 100,
+        "isAll": false,
+        "title": "内边距"
+      },
+      "generalStyleTitle": "通用样式",
+      "topConfig": {
+        "val": 0,
+        "min": 0,
+        "title": "上边距"
+      },
+      "bntStyleConfig": {
+        "tabList": [
+          {
+            "name": "样式1",
+            "icon": "icon-circle"
+          },
+          {
+            "name": "样式2",
+            "icon": "icon-plus"
+          },
+          {
+            "name": "样式3",
+            "icon": "icon-cart"
+          }
+        ],
+        "tabVal": 0,
+        "title": "按钮样式"
+      },
+      "fillet": {
+        "valName": "圆角值",
+        "val": 8,
+        "min": 0,
+        "valList": [
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          },
+          {
+            "val": 0
+          }
+        ],
+        "title": "背景圆角",
+        "type": 0,
+        "list": [
+          {
+            "val": "全部",
+            "icon": "iconcaozuo-zhengti"
+          },
+          {
+            "val": "单个",
+            "icon": "iconcaozuo-bianjiao"
+          }
+        ]
+      },
+      "toneConfig": {
+        "tabList": [
+          {
+            "name": "跟随主题风格"
+          },
+          {
+            "name": "自定义"
+          }
+        ],
+        "tabVal": 0,
+        "title": "色调"
+      }
+    }
+  },
+  "is_show": 1,
+  "is_bg_pic": 0,
+  "cover_pic": ""
+}

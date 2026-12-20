@@ -30,4 +30,7 @@ public interface ISysFileService extends IService<SysFile> {
 
     /** 批量移动分组（groupId 为 null 表示移到未分组） */
     boolean moveBatch(List<Long> ids, Long groupId, String clientId);
+
+    /** 当前客户端使用过的存储目录列表 */
+    List<String> listDirs();
 }

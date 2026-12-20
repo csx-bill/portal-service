@@ -22,6 +22,7 @@
         <module>portal-auth</module>
         <module>portal-system</module>
         <module>portal-scrm</module>
+        <module>portal-mall</module>
         <module>portal-boot</module>
     </modules>
 

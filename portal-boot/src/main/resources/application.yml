@@ -68,6 +68,116 @@ tenant:
     - wx_welcome_msg_rule
     - wx_script_group
     - wx_script
+    # 商城模块（mall_region 为静态字典，不进租户表）
+    - mall_category
+    - mall_product
+    - mall_product_description
+    - mall_product_attr
+    - mall_product_attr_option
+    - mall_product_attr_value
+    - mall_product_rule
+    - mall_product_reply
+    - mall_product_guarantee
+    - mall_shipping_templates
+    - mall_shipping_templates_region
+    - mall_shipping_templates_free
+    # 装修模块
+    - mall_decorate_theme
+    - mall_decorate_theme_page
+    - mall_decorate_splash
+    # 营销模块
+    - mall_coupon
+    - mall_coupon_user
+    - mall_seckill_time
+    - mall_seckill
+    - mall_bargain
+    - mall_bargain_user
+    - mall_bargain_help
+    - mall_combination
+    - mall_combination_team
+    - mall_combination_member
+    - mall_marketing_attr
+    - mall_marketing_attr_value
+    - mall_full_reduction
+    # 积分模块
+    - mall_points_rule
+    - mall_points_log
+    - mall_points_goods
+    - mall_points_record
+    - mall_user_sign
+    # 内容模块
+    - mall_article
+    - mall_brand
+    - mall_search_hot
+    - mall_i18n_config
+    - mall_wechat_config
+    - mall_order_refund
+    - mall_order_refund_item
+    # 分销模块
+    - mall_distribution_config
+    - mall_distribution_product
+    - mall_distribution_sku
+    # 用户模块（商城买家，独立于平台 sys_user）
+    - mall_user
+    - mall_user_tag
+    - mall_user_group
+    - mall_user_bill
+    - mall_user_favorite
+    - mall_user_browse_history
+    - mall_user_level
+    - mall_user_growth_log
+    # 订单模块
+    - mall_user_address
+    - mall_cart
+    - mall_order
+    - mall_order_info
+    - mall_order_status
+    # 财务模块
+    - mall_user_brokerage_record
+    - mall_user_extract
+
+# 商城配置
+mall:
+  product:
+    # 警戒库存阈值：库存 ≤ 该值的商品进入「警戒库存」页签，默认 20
+    stock-warning: 20
+  order:
+    # 未支付订单超时关闭（分钟）
+    unpaid-timeout-minutes: 30
+    # 发货后自动确认收货（天）
+    auto-receive-days: 10
+    # 自动任务执行周期（Spring cron，6 位）
+    job-cron: "0 */5 * * * ?"
+  sms:
+    # 短信通道：mock 直接回传验证码；aliyun 走阿里云短信 SendSms
+    provider: ${MALL_SMS_PROVIDER:mock}
+    mock-enabled: ${MALL_SMS_MOCK_ENABLED:false}
+    # 阿里云短信配置（provider=aliyun 时必填）
+    access-key-id: ${MALL_SMS_ACCESS_KEY_ID:}
+    access-key-secret: ${MALL_SMS_ACCESS_KEY_SECRET:}
+    sign-name: ${MALL_SMS_SIGN_NAME:}
+    template-code: ${MALL_SMS_TEMPLATE_CODE:}
+    template-param-name: ${MALL_SMS_TEMPLATE_PARAM_NAME:code}
+    region-id: ${MALL_SMS_REGION_ID:cn-hangzhou}
+    endpoint: ${MALL_SMS_ENDPOINT:https://dysmsapi.aliyuncs.com}
+  coupon:
+    # 优惠券过期状态清理任务（Spring cron，6 位）
+    expire-cron: ${MALL_COUPON_EXPIRE_CRON:0 20 0 * * ?}
+  logistics:
+    # 物流轨迹：mock 生成演示轨迹；kuaidi100 走快递100实时查询
+    provider: ${MALL_LOGISTICS_PROVIDER:mock}
+    mock-enabled: ${MALL_LOGISTICS_MOCK_ENABLED:true}
+    key: ${MALL_LOGISTICS_KUAIDI100_KEY:}
+    customer: ${MALL_LOGISTICS_KUAIDI100_CUSTOMER:}
+    endpoint: ${MALL_LOGISTICS_ENDPOINT:https://poll.kuaidi100.com/poll/query.do}
+  pay:
+    # 支付 / 退款回调公网地址前缀（固定域名，不含末尾 /）；回调地址由它自动拼接，不在后台配置
+    callback-base-url: ${MALL_PAY_CALLBACK_BASE_URL:http://127.0.0.1:8089}
+  wechat:
+    # 小程序登录、订阅消息与微信支付配置统一在后台「商城配置」页面维护
+    pay:
+      # 微信支付 / 退款定时对账（Spring cron，6 位）
+      reconcile-cron: ${MALL_WECHAT_RECONCILE_CRON:0 15 * * * ?}
 
 # knife4j的增强配置
 knife4j:
@@ -86,6 +196,9 @@ knife4j:
 security:
   ignore-urls:
     - /oauth2/**
+    # 微信支付 / 退款回调：微信服务器匿名调用
+    - /mall/pay/wechat/notify
+    - /mall/pay/wechat/refund/notify
     # 企微回调：腾讯服务器匿名调用
     - /scrm/cp/self/**
     # 接口文档（knife4j/swagger）
@@ -98,6 +211,9 @@ security:
     - /local/**
     # Spring 错误派发路径，拦截会干扰异常响应
     - /error
+  # 仅跳过 Sa-Token 登录校验：租户/客户端/数据权限仍生效，供小程序匿名浏览
+  sa-exclude-urls:
+    - /mall/app/public/**
 
 ############## Sa-Token 配置 (文档: https://sa-token.cc) ##############
 sa-token:

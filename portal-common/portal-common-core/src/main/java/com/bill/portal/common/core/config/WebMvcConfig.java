@@ -37,6 +37,7 @@ public class WebMvcConfig implements WebMvcConfigurer {
         // 放在租户/客户端拦截器之后，权限查询时上下文已就绪
         registry.addInterceptor(new SaInterceptor(handle -> StpUtil.checkLogin()))
                 .addPathPatterns("/**")
-                .excludePathPatterns(ignoreUrls);
+                .excludePathPatterns(ignoreUrls)
+                .excludePathPatterns(securityProperties.getSaExcludeUrls());
     }
 }

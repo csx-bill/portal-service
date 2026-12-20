@@ -37,9 +37,15 @@ public class SysFileController {
         return R.success(sysFileService.pageFiles(page, query));
     }
 
+    @GetMapping("/dirs")
+    @Operation(summary = "存储目录列表", description = "当前客户端已使用的存储目录（去重排序）")
+    public R<java.util.List<String>> dirs() {
+        return R.success(sysFileService.listDirs());
+    }
+
     @PostMapping("/upload")
     @SaCheckPermission("#clientId:file:upload")
-    @Operation(summary = "上传文件", description = "上传文件（落盘 + 写入元数据），可选指定分组；返回 fileName 与访问地址 url")
+    @Operation(summary = "上传文件", description = "上传文件（落盘 + 写入元数据），dir 支持自定义多级目录；返回 fileName 与访问地址 url")
     public R<SysFileUploadDTO> upload(@RequestPart("file") MultipartFile file, @RequestParam(value = "dir", required = false) String dir,
                              @RequestParam(value = "groupId", required = false) Long groupId,
                              @RequestParam(value = "type", required = false) String type) throws Exception {

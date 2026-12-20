@@ -21,4 +21,10 @@ public class SecurityProperties {
     /** 免认证地址（Ant 风格），统一在 application.yml 的 security.ignore-urls 中配置 */
     private List<String> ignoreUrls = new ArrayList<>();
 
+    /**
+     * 仅跳过 Sa-Token 登录校验的地址（Ant 风格）：租户/客户端/数据权限拦截器仍执行，
+     * 适用于小程序首页、商品、分类等匿名浏览接口。
+     */
+    private List<String> saExcludeUrls = new ArrayList<>();
+
 }
